@@ -1,5 +1,23 @@
 {
   "trades": {
+    "HUBG_2026-12-01": {
+      "symbol": "HUBG",
+      "date": "2026-12-01",
+      "direction": "long",
+      "entryTime": "2026-12-01T18:10:00Z",
+      "entryPrice": 22.37,
+      "shares": 2,
+      "convictionScore": 0.0034,
+      "allocDollar": 50.25,
+      "stopPrice": 21.698900000000002,
+      "targetPrice": 23.2648,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0202,
+      "pctChangeAtScreen": 3.0876,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "CENT_2026-11-25": {
       "symbol": "CENT",
       "date": "2026-11-25",
@@ -1636,8 +1654,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-01T18:10:50.048046+00:00",
-    "lastCheckEt": "2026-12-01T13:10:50.039229-05:00",
+    "lastCheckAt": "2026-12-01T18:11:49.943896+00:00",
+    "lastCheckEt": "2026-12-01T13:11:49.943186-05:00",
     "status": "ok"
   }
 }
