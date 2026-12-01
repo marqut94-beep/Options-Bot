@@ -1119,5 +1119,13 @@
     "direction": "long",
     "stockEntryPrice": 22.37,
     "allocDollar": 50.25
+  },
+  {
+    "id": "HUBG_2026-12-01_exit_close_all_2026-12-01T20:55:13.038303+00:00",
+    "tradeId": "HUBG_2026-12-01",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-01T20:55:13.038307+00:00",
+    "symbol": "HUBG",
+    "reason": "eod"
   }
 ]
