@@ -11,7 +11,7 @@
       "allocDollar": 50.25,
       "stopPrice": 21.698900000000002,
       "targetPrice": 23.2648,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0202,
       "pctChangeAtScreen": 3.0876,
@@ -20,7 +20,12 @@
       "lastPrice": 22.485,
       "lastPriceAt": "2026-12-01T20:53:00Z",
       "unrealizedDollar": 0.23,
-      "unrealizedPct": 0.5141
+      "unrealizedPct": 0.5141,
+      "exitTime": "2026-12-01T20:55:13.038270+00:00",
+      "exitPrice": 22.41,
+      "exitReason": "eod",
+      "returnPct": 0.1788,
+      "dollarPnl": 0.08
     },
     "CENT_2026-11-25": {
       "symbol": "CENT",
@@ -1662,8 +1667,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-01T20:54:12.843703+00:00",
-    "lastCheckEt": "2026-12-01T15:54:12.842951-05:00",
+    "lastCheckAt": "2026-12-01T20:55:12.826984+00:00",
+    "lastCheckEt": "2026-12-01T15:55:12.826207-05:00",
     "status": "ok"
   }
 }
