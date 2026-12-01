@@ -2904,5 +2904,19 @@
     "contracts": 44,
     "needsRobinhoodPricing": false,
     "reason": "eod"
+  },
+  {
+    "id": "HUBG_2026-12-01_entry_2026-12-01T18:11:53.561673+00:00",
+    "tradeId": "HUBG_2026-12-01",
+    "action": "entry",
+    "createdAt": "2026-12-01T18:11:53.561677+00:00",
+    "symbol": "HUBG",
+    "direction": "long",
+    "optionSymbol": null,
+    "contracts": null,
+    "optionEntryPriceAtScreen": null,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 22.37,
+    "allocDollar": 5231.65
   }
 ]
