@@ -1,5 +1,29 @@
 {
   "trades": {
+    "HUBG_2026-12-01": {
+      "symbol": "HUBG",
+      "date": "2026-12-01",
+      "direction": "long",
+      "entryTime": "2026-12-01T18:10:00Z",
+      "entryPrice": 22.37,
+      "shares": 234,
+      "convictionScore": 0.0309,
+      "allocDollar": 5231.65,
+      "stopPrice": 21.698900000000002,
+      "targetPrice": 23.2648,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.3706,
+      "pctChangeAtScreen": 3.0876,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": null,
+      "optionStrike": null,
+      "optionExpiration": null,
+      "optionEntryPrice": null,
+      "optionEntryTime": "2026-12-01T18:11:53.561648+00:00",
+      "optionContracts": null,
+      "optionPricedVia": null
+    },
     "SOXL_2026-11-25": {
       "symbol": "SOXL",
       "date": "2026-11-25",
@@ -4094,8 +4118,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-01T18:10:50.419727+00:00",
-    "lastCheckEt": "2026-12-01T13:10:50.409994-05:00",
+    "lastCheckAt": "2026-12-01T18:11:50.300790+00:00",
+    "lastCheckEt": "2026-12-01T13:11:50.299306-05:00",
     "status": "ok"
   }
 }
