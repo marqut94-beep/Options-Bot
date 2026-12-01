@@ -11,7 +11,7 @@
       "allocDollar": 5231.65,
       "stopPrice": 21.698900000000002,
       "targetPrice": 23.2648,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.3706,
       "pctChangeAtScreen": 3.0876,
@@ -26,7 +26,12 @@
       "lastPrice": 22.485,
       "lastPriceAt": "2026-12-01T20:53:00Z",
       "unrealizedDollar": 26.91,
-      "unrealizedPct": 0.5141
+      "unrealizedPct": 0.5141,
+      "exitTime": "2026-12-01T20:55:57.278429+00:00",
+      "exitPrice": 22.41,
+      "exitReason": "eod",
+      "returnPct": 0.1788,
+      "dollarPnl": 9.36
     },
     "SOXL_2026-11-25": {
       "symbol": "SOXL",
@@ -4122,8 +4127,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-01T20:54:56.999511+00:00",
-    "lastCheckEt": "2026-12-01T15:54:56.997946-05:00",
+    "lastCheckAt": "2026-12-01T20:55:57.019700+00:00",
+    "lastCheckEt": "2026-12-01T15:55:57.010011-05:00",
     "status": "ok"
   }
 }
