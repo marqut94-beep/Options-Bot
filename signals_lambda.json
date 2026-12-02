@@ -2982,5 +2982,27 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 39.39,
     "allocDollar": 5024.12
+  },
+  {
+    "id": "ARE_2026-12-02_exit_close_all_2026-12-02T20:55:48.217127+00:00",
+    "tradeId": "ARE_2026-12-02",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-02T20:55:48.217131+00:00",
+    "symbol": "ARE",
+    "optionSymbol": null,
+    "contracts": null,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "M_2026-12-02_exit_close_all_2026-12-02T20:55:48.635331+00:00",
+    "tradeId": "M_2026-12-02",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-02T20:55:48.635335+00:00",
+    "symbol": "M",
+    "optionSymbol": "M261204P00021500",
+    "contracts": 179,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
