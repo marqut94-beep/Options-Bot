@@ -1,5 +1,23 @@
 {
   "trades": {
+    "GTLB_2026-12-02": {
+      "symbol": "GTLB",
+      "date": "2026-12-02",
+      "direction": "short",
+      "entryTime": "2026-12-02T15:14:00Z",
+      "entryPrice": 50.74,
+      "shares": 1,
+      "convictionScore": 0.0121,
+      "allocDollar": 50.91,
+      "stopPrice": 52.2622,
+      "targetPrice": 48.7104,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0727,
+      "pctChangeAtScreen": -13.1462,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "HUBG_2026-12-01": {
       "symbol": "HUBG",
       "date": "2026-12-01",
@@ -1663,8 +1681,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-02T15:14:49.988521+00:00",
-    "lastCheckEt": "2026-12-02T10:14:49.959715-05:00",
+    "lastCheckAt": "2026-12-02T15:15:49.996944+00:00",
+    "lastCheckEt": "2026-12-02T10:15:49.996257-05:00",
     "status": "ok"
   }
 }
