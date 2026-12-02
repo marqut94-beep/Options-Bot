@@ -1,5 +1,23 @@
 {
   "trades": {
+    "ARE_2026-12-02": {
+      "symbol": "ARE",
+      "date": "2026-12-02",
+      "direction": "short",
+      "entryTime": "2026-12-02T20:07:00Z",
+      "entryPrice": 39.48,
+      "shares": 1,
+      "convictionScore": 0.0001,
+      "allocDollar": 50.01,
+      "stopPrice": 40.6644,
+      "targetPrice": 37.9008,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0004,
+      "pctChangeAtScreen": -8.8011,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "M_2026-12-02": {
       "symbol": "M",
       "date": "2026-12-02",
@@ -17,10 +35,10 @@
       "pctChangeAtScreen": -9.4807,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 21.075,
-      "lastPriceAt": "2026-12-02T20:06:00Z",
-      "unrealizedDollar": 0.03,
-      "unrealizedPct": 0.0759
+      "lastPrice": 21.065,
+      "lastPriceAt": "2026-12-02T20:07:00Z",
+      "unrealizedDollar": 0.05,
+      "unrealizedPct": 0.1233
     },
     "GTLB_2026-12-02": {
       "symbol": "GTLB",
@@ -1712,8 +1730,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-02T20:07:49.918711+00:00",
-    "lastCheckEt": "2026-12-02T15:07:49.917968-05:00",
+    "lastCheckAt": "2026-12-02T20:08:49.938019+00:00",
+    "lastCheckEt": "2026-12-02T15:08:49.925118-05:00",
     "status": "ok"
   }
 }
