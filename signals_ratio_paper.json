@@ -1064,5 +1064,21 @@
     "direction": "short",
     "stockEntryPrice": 39.48,
     "allocDollar": 50.01
+  },
+  {
+    "id": "ARE_2026-12-02_exit_close_all_2026-12-02T20:56:50.129777+00:00",
+    "tradeId": "ARE_2026-12-02",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-02T20:56:50.129782+00:00",
+    "symbol": "ARE",
+    "reason": "eod"
+  },
+  {
+    "id": "M_2026-12-02_exit_close_all_2026-12-02T20:56:50.326737+00:00",
+    "tradeId": "M_2026-12-02",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-02T20:56:50.326742+00:00",
+    "symbol": "M",
+    "reason": "eod"
   }
 ]
