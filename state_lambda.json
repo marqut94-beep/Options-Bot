@@ -1,5 +1,29 @@
 {
   "trades": {
+    "ARE_2026-12-02": {
+      "symbol": "ARE",
+      "date": "2026-12-02",
+      "direction": "short",
+      "entryTime": "2026-12-02T20:01:00Z",
+      "entryPrice": 39.39,
+      "shares": 128,
+      "convictionScore": 0.0032,
+      "allocDollar": 5024.12,
+      "stopPrice": 40.5717,
+      "targetPrice": 37.8144,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0386,
+      "pctChangeAtScreen": -9.009,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": null,
+      "optionStrike": null,
+      "optionExpiration": null,
+      "optionEntryPrice": null,
+      "optionEntryTime": "2026-12-02T20:02:54.024762+00:00",
+      "optionContracts": null,
+      "optionPricedVia": null
+    },
     "M_2026-12-02": {
       "symbol": "M",
       "date": "2026-12-02",
@@ -23,10 +47,10 @@
       "optionEntryTime": "2026-12-02T15:45:54.094112+00:00",
       "optionContracts": 179,
       "optionPricedVia": "trade",
-      "lastPrice": 21.0599,
-      "lastPriceAt": "2026-12-02T20:00:00Z",
-      "unrealizedDollar": 139.78,
-      "unrealizedPct": 2.793
+      "lastPrice": 21.055,
+      "lastPriceAt": "2026-12-02T20:01:00Z",
+      "unrealizedDollar": 140.91,
+      "unrealizedPct": 2.8156
     },
     "GTLB_2026-12-02": {
       "symbol": "GTLB",
@@ -4191,8 +4215,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-02T20:01:50.985720+00:00",
-    "lastCheckEt": "2026-12-02T15:01:50.984589-05:00",
+    "lastCheckAt": "2026-12-02T20:02:50.345076+00:00",
+    "lastCheckEt": "2026-12-02T15:02:50.343963-05:00",
     "status": "ok"
   }
 }
