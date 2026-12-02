@@ -11,7 +11,7 @@
       "allocDollar": 50.01,
       "stopPrice": 40.6644,
       "targetPrice": 37.9008,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0004,
       "pctChangeAtScreen": -8.8011,
@@ -20,7 +20,12 @@
       "lastPrice": 40.31,
       "lastPriceAt": "2026-12-02T20:53:00Z",
       "unrealizedDollar": -0.83,
-      "unrealizedPct": -2.1023
+      "unrealizedPct": -2.1023,
+      "exitTime": "2026-12-02T20:56:50.129742+00:00",
+      "exitPrice": 40.2,
+      "exitReason": "eod",
+      "returnPct": -1.8237,
+      "dollarPnl": -0.72
     },
     "M_2026-12-02": {
       "symbol": "M",
@@ -33,7 +38,7 @@
       "allocDollar": 50.08,
       "stopPrice": 21.723730000000003,
       "targetPrice": 20.24736,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0062,
       "pctChangeAtScreen": -9.4807,
@@ -42,7 +47,12 @@
       "lastPrice": 20.985,
       "lastPriceAt": "2026-12-02T20:53:00Z",
       "unrealizedDollar": 0.21,
-      "unrealizedPct": 0.5026
+      "unrealizedPct": 0.5026,
+      "exitTime": "2026-12-02T20:56:50.326705+00:00",
+      "exitPrice": 21.005,
+      "exitReason": "eod",
+      "returnPct": 0.4078,
+      "dollarPnl": 0.17
     },
     "GTLB_2026-12-02": {
       "symbol": "GTLB",
@@ -1734,8 +1744,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-02T20:54:49.892984+00:00",
-    "lastCheckEt": "2026-12-02T15:54:49.892263-05:00",
+    "lastCheckAt": "2026-12-02T20:56:49.934260+00:00",
+    "lastCheckEt": "2026-12-02T15:56:49.933526-05:00",
     "status": "ok"
   }
 }
