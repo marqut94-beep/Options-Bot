@@ -2929,5 +2929,19 @@
     "contracts": null,
     "needsRobinhoodPricing": false,
     "reason": "eod"
+  },
+  {
+    "id": "GTLB_2026-12-02_entry_2026-12-02T15:12:06.290715+00:00",
+    "tradeId": "GTLB_2026-12-02",
+    "action": "entry",
+    "createdAt": "2026-12-02T15:12:06.290721+00:00",
+    "symbol": "GTLB",
+    "direction": "short",
+    "optionSymbol": "GTLB261204P00051000",
+    "contracts": 24,
+    "optionEntryPriceAtScreen": 2.05,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 51.0426,
+    "allocDollar": 5039.38
   }
 ]
