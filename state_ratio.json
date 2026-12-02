@@ -1,5 +1,23 @@
 {
   "trades": {
+    "M_2026-12-02": {
+      "symbol": "M",
+      "date": "2026-12-02",
+      "direction": "short",
+      "entryTime": "2026-12-02T16:04:00Z",
+      "entryPrice": 21.091,
+      "shares": 2,
+      "convictionScore": 0.001,
+      "allocDollar": 50.08,
+      "stopPrice": 21.723730000000003,
+      "targetPrice": 20.24736,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0062,
+      "pctChangeAtScreen": -9.4807,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "GTLB_2026-12-02": {
       "symbol": "GTLB",
       "date": "2026-12-02",
@@ -1694,8 +1712,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-02T16:04:12.867393+00:00",
-    "lastCheckEt": "2026-12-02T11:04:12.866641-05:00",
+    "lastCheckAt": "2026-12-02T16:05:12.826958+00:00",
+    "lastCheckEt": "2026-12-02T11:05:12.826240-05:00",
     "status": "ok"
   }
 }
