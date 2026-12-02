@@ -1,5 +1,29 @@
 {
   "trades": {
+    "GTLB_2026-12-02": {
+      "symbol": "GTLB",
+      "date": "2026-12-02",
+      "direction": "short",
+      "entryTime": "2026-12-02T15:11:00Z",
+      "entryPrice": 51.0426,
+      "shares": 99,
+      "convictionScore": 0.0053,
+      "allocDollar": 5039.38,
+      "stopPrice": 52.573878,
+      "targetPrice": 49.000896,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.063,
+      "pctChangeAtScreen": -12.6282,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "GTLB261204P00051000",
+      "optionStrike": "51",
+      "optionExpiration": "2026-12-04",
+      "optionEntryPrice": 2.05,
+      "optionEntryTime": "2026-12-02T15:12:06.290686+00:00",
+      "optionContracts": 24,
+      "optionPricedVia": "trade"
+    },
     "HUBG_2026-12-01": {
       "symbol": "HUBG",
       "date": "2026-12-01",
@@ -4127,8 +4151,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-02T15:11:02.941452+00:00",
-    "lastCheckEt": "2026-12-02T10:11:02.903853-05:00",
+    "lastCheckAt": "2026-12-02T15:12:02.902187+00:00",
+    "lastCheckEt": "2026-12-02T10:12:02.880556-05:00",
     "status": "ok"
   }
 }
