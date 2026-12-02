@@ -1044,5 +1044,15 @@
     "symbol": "GTLB",
     "stockEntryPrice": 50.74,
     "reason": "stop"
+  },
+  {
+    "id": "M_2026-12-02_entry_2026-12-02T16:05:53.042247+00:00",
+    "tradeId": "M_2026-12-02",
+    "action": "entry",
+    "createdAt": "2026-12-02T16:05:53.042259+00:00",
+    "symbol": "M",
+    "direction": "short",
+    "stockEntryPrice": 21.091,
+    "allocDollar": 50.08
   }
 ]
