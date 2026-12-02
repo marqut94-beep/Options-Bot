@@ -17,10 +17,10 @@
       "pctChangeAtScreen": -9.4807,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 21.095,
-      "lastPriceAt": "2026-12-02T19:34:00Z",
-      "unrealizedDollar": -0.01,
-      "unrealizedPct": -0.019
+      "lastPrice": 21.065,
+      "lastPriceAt": "2026-12-02T19:35:00Z",
+      "unrealizedDollar": 0.05,
+      "unrealizedPct": 0.1233
     },
     "GTLB_2026-12-02": {
       "symbol": "GTLB",
@@ -1716,8 +1716,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-02T19:35:12.850811+00:00",
-    "lastCheckEt": "2026-12-02T14:35:12.850090-05:00",
+    "lastCheckAt": "2026-12-02T19:36:12.881736+00:00",
+    "lastCheckEt": "2026-12-02T14:36:12.880967-05:00",
     "status": "ok"
   }
 }
