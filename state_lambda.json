@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-02T15:12:06.290686+00:00",
       "optionContracts": 24,
       "optionPricedVia": "trade",
-      "lastPrice": 50.89,
-      "lastPriceAt": "2026-12-02T15:35:00Z",
-      "unrealizedDollar": 15.11,
-      "unrealizedPct": 0.299
+      "lastPrice": 51.25,
+      "lastPriceAt": "2026-12-02T15:37:00Z",
+      "unrealizedDollar": -20.53,
+      "unrealizedPct": -0.4063
     },
     "HUBG_2026-12-01": {
       "symbol": "HUBG",
@@ -4155,8 +4155,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-02T15:36:56.408440+00:00",
-    "lastCheckEt": "2026-12-02T10:36:56.406792-05:00",
+    "lastCheckAt": "2026-12-02T15:38:04.587253+00:00",
+    "lastCheckEt": "2026-12-02T10:38:04.585641-05:00",
     "status": "ok"
   }
 }
