@@ -2954,5 +2954,19 @@
     "contracts": 24,
     "needsRobinhoodPricing": false,
     "reason": "stop"
+  },
+  {
+    "id": "M_2026-12-02_entry_2026-12-02T15:45:54.094133+00:00",
+    "tradeId": "M_2026-12-02",
+    "action": "entry",
+    "createdAt": "2026-12-02T15:45:54.094137+00:00",
+    "symbol": "M",
+    "direction": "short",
+    "optionSymbol": "M261204P00021500",
+    "contracts": 179,
+    "optionEntryPriceAtScreen": 0.28,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 21.665,
+    "allocDollar": 5012.87
   }
 ]
