@@ -1,5 +1,29 @@
 {
   "trades": {
+    "M_2026-12-02": {
+      "symbol": "M",
+      "date": "2026-12-02",
+      "direction": "short",
+      "entryTime": "2026-12-02T15:44:00Z",
+      "entryPrice": 21.665,
+      "shares": 231,
+      "convictionScore": 0.0017,
+      "allocDollar": 5012.87,
+      "stopPrice": 22.31495,
+      "targetPrice": 20.798399999999997,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0206,
+      "pctChangeAtScreen": -7.0172,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "M261204P00021500",
+      "optionStrike": "21.5",
+      "optionExpiration": "2026-12-04",
+      "optionEntryPrice": 0.28,
+      "optionEntryTime": "2026-12-02T15:45:54.094112+00:00",
+      "optionContracts": 179,
+      "optionPricedVia": "trade"
+    },
     "GTLB_2026-12-02": {
       "symbol": "GTLB",
       "date": "2026-12-02",
@@ -4163,8 +4187,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-02T15:44:50.577686+00:00",
-    "lastCheckEt": "2026-12-02T10:44:50.576107-05:00",
+    "lastCheckAt": "2026-12-02T15:45:50.668210+00:00",
+    "lastCheckEt": "2026-12-02T10:45:50.646291-05:00",
     "status": "ok"
   }
 }
