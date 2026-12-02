@@ -1127,5 +1127,15 @@
     "createdAt": "2026-12-01T20:55:13.038307+00:00",
     "symbol": "HUBG",
     "reason": "eod"
+  },
+  {
+    "id": "GTLB_2026-12-02_entry_2026-12-02T15:15:15.973891+00:00",
+    "tradeId": "GTLB_2026-12-02",
+    "action": "entry",
+    "createdAt": "2026-12-02T15:15:15.973903+00:00",
+    "symbol": "GTLB",
+    "direction": "short",
+    "stockEntryPrice": 50.74,
+    "allocDollar": 50.91
   }
 ]
