@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-02T20:02:54.024762+00:00",
       "optionContracts": null,
       "optionPricedVia": null,
-      "lastPrice": 39.69,
-      "lastPriceAt": "2026-12-02T20:13:00Z",
-      "unrealizedDollar": -38.4,
-      "unrealizedPct": -0.7616
+      "lastPrice": 39.645,
+      "lastPriceAt": "2026-12-02T20:16:00Z",
+      "unrealizedDollar": -32.64,
+      "unrealizedPct": -0.6474
     },
     "M_2026-12-02": {
       "symbol": "M",
@@ -51,10 +51,10 @@
       "optionEntryTime": "2026-12-02T15:45:54.094112+00:00",
       "optionContracts": 179,
       "optionPricedVia": "trade",
-      "lastPrice": 21.115,
-      "lastPriceAt": "2026-12-02T20:13:00Z",
-      "unrealizedDollar": 127.05,
-      "unrealizedPct": 2.5387
+      "lastPrice": 21.085,
+      "lastPriceAt": "2026-12-02T20:16:00Z",
+      "unrealizedDollar": 133.98,
+      "unrealizedPct": 2.6771
     },
     "GTLB_2026-12-02": {
       "symbol": "GTLB",
@@ -4219,8 +4219,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-02T20:14:57.229053+00:00",
-    "lastCheckEt": "2026-12-02T15:14:57.227551-05:00",
+    "lastCheckAt": "2026-12-02T20:17:01.183223+00:00",
+    "lastCheckEt": "2026-12-02T15:17:01.141514-05:00",
     "status": "ok"
   }
 }
