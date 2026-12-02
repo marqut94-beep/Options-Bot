@@ -2943,5 +2943,16 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 51.0426,
     "allocDollar": 5039.38
+  },
+  {
+    "id": "GTLB_2026-12-02_exit_close_all_2026-12-02T15:43:50.930370+00:00",
+    "tradeId": "GTLB_2026-12-02",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-02T15:43:50.930374+00:00",
+    "symbol": "GTLB",
+    "optionSymbol": "GTLB261204P00051000",
+    "contracts": 24,
+    "needsRobinhoodPricing": false,
+    "reason": "stop"
   }
 ]
