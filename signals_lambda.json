@@ -3018,5 +3018,19 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 295.42,
     "allocDollar": 5013.93
+  },
+  {
+    "id": "HRL_2026-12-03_entry_2026-12-03T15:46:54.189130+00:00",
+    "tradeId": "HRL_2026-12-03",
+    "action": "entry",
+    "createdAt": "2026-12-03T15:46:54.189134+00:00",
+    "symbol": "HRL",
+    "direction": "short",
+    "optionSymbol": "HRL261204P00019000",
+    "contracts": 192,
+    "optionEntryPriceAtScreen": 0.26,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 19.045,
+    "allocDollar": 5006.09
   }
 ]
