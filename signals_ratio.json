@@ -1192,5 +1192,14 @@
     "direction": "short",
     "stockEntryPrice": 18.855,
     "allocDollar": 50.02
+  },
+  {
+    "id": "HRL_2026-12-03_exit_close_all_2026-12-03T18:01:13.007648+00:00",
+    "tradeId": "HRL_2026-12-03",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-03T18:01:13.007652+00:00",
+    "symbol": "HRL",
+    "stockEntryPrice": 18.855,
+    "reason": "stop"
   }
 ]
