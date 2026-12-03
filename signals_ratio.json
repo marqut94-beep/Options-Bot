@@ -1182,5 +1182,15 @@
     "createdAt": "2026-12-02T20:55:13.268792+00:00",
     "symbol": "M",
     "reason": "eod"
+  },
+  {
+    "id": "HRL_2026-12-03_entry_2026-12-03T16:25:16.110092+00:00",
+    "tradeId": "HRL_2026-12-03",
+    "action": "entry",
+    "createdAt": "2026-12-03T16:25:16.110104+00:00",
+    "symbol": "HRL",
+    "direction": "short",
+    "stockEntryPrice": 18.855,
+    "allocDollar": 50.02
   }
 ]
