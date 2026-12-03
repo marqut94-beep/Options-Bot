@@ -3083,5 +3083,16 @@
     "needsRobinhoodPricing": false,
     "partialExitPct": 0.1,
     "reason": "target"
+  },
+  {
+    "id": "SAIC_2026-12-03_exit_close_all_2026-12-03T20:54:50.597154+00:00",
+    "tradeId": "SAIC_2026-12-03",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-03T20:54:50.597159+00:00",
+    "symbol": "SAIC",
+    "optionSymbol": null,
+    "contracts": null,
+    "needsRobinhoodPricing": false,
+    "reason": "stop"
   }
 ]
