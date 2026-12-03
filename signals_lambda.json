@@ -3094,5 +3094,27 @@
     "contracts": null,
     "needsRobinhoodPricing": false,
     "reason": "stop"
+  },
+  {
+    "id": "HRL_2026-12-03_exit_close_all_2026-12-03T20:55:50.818384+00:00",
+    "tradeId": "HRL_2026-12-03",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-03T20:55:50.818387+00:00",
+    "symbol": "HRL",
+    "optionSymbol": "HRL261204P00019000",
+    "contracts": 192,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "BIIB_2026-12-03_exit_close_all_2026-12-03T20:55:51.203722+00:00",
+    "tradeId": "BIIB_2026-12-03",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-03T20:55:51.203725+00:00",
+    "symbol": "BIIB",
+    "optionSymbol": "BIIB261204C00295000",
+    "contracts": 5,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
