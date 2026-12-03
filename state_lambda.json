@@ -1,5 +1,29 @@
 {
   "trades": {
+    "BIIB_2026-12-03": {
+      "symbol": "BIIB",
+      "date": "2026-12-03",
+      "direction": "long",
+      "entryTime": "2026-12-03T15:42:00Z",
+      "entryPrice": 295.42,
+      "shares": 17,
+      "convictionScore": 0.0019,
+      "allocDollar": 5013.93,
+      "stopPrice": 286.55740000000003,
+      "targetPrice": 307.2368,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0223,
+      "pctChangeAtScreen": 7.4665,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "BIIB261204C00295000",
+      "optionStrike": "295",
+      "optionExpiration": "2026-12-04",
+      "optionEntryPrice": 7.7,
+      "optionEntryTime": "2026-12-03T15:43:53.689197+00:00",
+      "optionContracts": 6,
+      "optionPricedVia": "trade"
+    },
     "ARE_2026-12-02": {
       "symbol": "ARE",
       "date": "2026-12-02",
@@ -4232,8 +4256,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-03T15:41:50.361663+00:00",
-    "lastCheckEt": "2026-12-03T10:41:50.347991-05:00",
+    "lastCheckAt": "2026-12-03T15:43:50.101765+00:00",
+    "lastCheckEt": "2026-12-03T10:43:50.060026-05:00",
     "status": "ok"
   }
 }
