@@ -1,5 +1,23 @@
 {
   "trades": {
+    "HRL_2026-12-03": {
+      "symbol": "HRL",
+      "date": "2026-12-03",
+      "direction": "short",
+      "entryTime": "2026-12-03T16:24:00Z",
+      "entryPrice": 18.855,
+      "shares": 3,
+      "convictionScore": 0.0002,
+      "allocDollar": 50.02,
+      "stopPrice": 19.420650000000002,
+      "targetPrice": 18.1008,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0012,
+      "pctChangeAtScreen": -5.5834,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "ARE_2026-12-02": {
       "symbol": "ARE",
       "date": "2026-12-02",
@@ -1748,8 +1766,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-03T16:24:12.946890+00:00",
-    "lastCheckEt": "2026-12-03T11:24:12.946169-05:00",
+    "lastCheckAt": "2026-12-03T16:25:12.968951+00:00",
+    "lastCheckEt": "2026-12-03T11:25:12.948051-05:00",
     "status": "ok"
   }
 }
