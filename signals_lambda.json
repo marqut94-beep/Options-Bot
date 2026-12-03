@@ -3071,5 +3071,17 @@
     "contracts": null,
     "needsRobinhoodPricing": false,
     "reason": "stop"
+  },
+  {
+    "id": "BIIB_2026-12-03_exit_close_partial_2026-12-03T20:45:51.259613+00:00",
+    "tradeId": "BIIB_2026-12-03",
+    "action": "exit_close_partial",
+    "createdAt": "2026-12-03T20:45:51.259629+00:00",
+    "symbol": "BIIB",
+    "optionSymbol": "BIIB261204C00295000",
+    "contracts": 1,
+    "needsRobinhoodPricing": false,
+    "partialExitPct": 0.1,
+    "reason": "target"
   }
 ]
