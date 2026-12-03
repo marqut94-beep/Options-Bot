@@ -3060,5 +3060,16 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 146.72,
     "allocDollar": 5003.07
+  },
+  {
+    "id": "LSCC_2026-12-03_exit_close_all_2026-12-03T16:59:50.594307+00:00",
+    "tradeId": "LSCC_2026-12-03",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-03T16:59:50.594312+00:00",
+    "symbol": "LSCC",
+    "optionSymbol": null,
+    "contracts": null,
+    "needsRobinhoodPricing": false,
+    "reason": "stop"
   }
 ]
