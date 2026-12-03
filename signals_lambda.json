@@ -3032,5 +3032,19 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 19.045,
     "allocDollar": 5006.09
+  },
+  {
+    "id": "SAIC_2026-12-03_entry_2026-12-03T16:41:54.167661+00:00",
+    "tradeId": "SAIC_2026-12-03",
+    "action": "entry",
+    "createdAt": "2026-12-03T16:41:54.167665+00:00",
+    "symbol": "SAIC",
+    "direction": "long",
+    "optionSymbol": null,
+    "contracts": null,
+    "optionEntryPriceAtScreen": null,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 173.5,
+    "allocDollar": 5001.63
   }
 ]
