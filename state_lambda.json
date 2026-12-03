@@ -77,7 +77,7 @@
       "allocDollar": 5006.09,
       "stopPrice": 19.61635,
       "targetPrice": 18.2832,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0097,
       "pctChangeAtScreen": -4.6319,
@@ -92,7 +92,15 @@
       "lastPrice": 19.455,
       "lastPriceAt": "2026-12-03T20:53:00Z",
       "unrealizedDollar": -107.83,
-      "unrealizedPct": -2.1528
+      "unrealizedPct": -2.1528,
+      "optionExitPrice": 0.06,
+      "optionExitTime": "2026-12-03T20:55:50.818330+00:00",
+      "optionReturnPct": -76.9231,
+      "exitTime": "2026-12-03T20:55:50.818367+00:00",
+      "exitPrice": 19.51,
+      "exitReason": "eod",
+      "returnPct": -2.4416,
+      "dollarPnl": -122.29
     },
     "BIIB_2026-12-03": {
       "symbol": "BIIB",
@@ -105,7 +113,7 @@
       "allocDollar": 5013.93,
       "stopPrice": 286.55740000000003,
       "targetPrice": 307.2368,
-      "status": "open",
+      "status": "closed",
       "partialTaken": true,
       "relVol": 2.0223,
       "pctChangeAtScreen": 7.4665,
@@ -129,7 +137,15 @@
       "remainderFloor": 301.32840000000004,
       "remainderTarget": 330.8704000000001,
       "optionContractsPartial": 1,
-      "optionContractsRemainder": 5
+      "optionContractsRemainder": 5,
+      "optionExitPrice": 6.2,
+      "optionExitTime": "2026-12-03T20:55:51.203593+00:00",
+      "optionReturnPct": -19.4805,
+      "exitTime": "2026-12-03T20:55:51.203622+00:00",
+      "exitPrice": 308.2498,
+      "exitReason": "eod",
+      "returnPct": 4.3025,
+      "dollarPnl": 216.08
     },
     "ARE_2026-12-02": {
       "symbol": "ARE",
@@ -4363,8 +4379,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-03T20:54:50.359334+00:00",
-    "lastCheckEt": "2026-12-03T15:54:50.321431-05:00",
+    "lastCheckAt": "2026-12-03T20:55:50.398045+00:00",
+    "lastCheckEt": "2026-12-03T15:55:50.360179-05:00",
     "status": "ok"
   }
 }
