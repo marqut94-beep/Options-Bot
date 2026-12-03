@@ -56,10 +56,10 @@
       "optionEntryTime": "2026-12-03T16:41:54.167637+00:00",
       "optionContracts": null,
       "optionPricedVia": null,
-      "lastPrice": 170.54,
-      "lastPriceAt": "2026-12-03T18:37:00Z",
-      "unrealizedDollar": -85.84,
-      "unrealizedPct": -1.7061
+      "lastPrice": 170.57,
+      "lastPriceAt": "2026-12-03T18:38:00Z",
+      "unrealizedDollar": -84.97,
+      "unrealizedPct": -1.6888
     },
     "HRL_2026-12-03": {
       "symbol": "HRL",
@@ -84,10 +84,10 @@
       "optionEntryTime": "2026-12-03T15:46:54.189108+00:00",
       "optionContracts": 192,
       "optionPricedVia": "trade",
-      "lastPrice": 19.395,
-      "lastPriceAt": "2026-12-03T18:37:00Z",
-      "unrealizedDollar": -92.05,
-      "unrealizedPct": -1.8378
+      "lastPrice": 19.38,
+      "lastPriceAt": "2026-12-03T18:38:00Z",
+      "unrealizedDollar": -88.1,
+      "unrealizedPct": -1.759
     },
     "BIIB_2026-12-03": {
       "symbol": "BIIB",
@@ -112,10 +112,10 @@
       "optionEntryTime": "2026-12-03T15:43:53.689197+00:00",
       "optionContracts": 6,
       "optionPricedVia": "trade",
-      "lastPrice": 300.5,
-      "lastPriceAt": "2026-12-03T18:37:00Z",
-      "unrealizedDollar": 86.36,
-      "unrealizedPct": 1.7196
+      "lastPrice": 300.235,
+      "lastPriceAt": "2026-12-03T18:38:00Z",
+      "unrealizedDollar": 81.85,
+      "unrealizedPct": 1.6299
     },
     "ARE_2026-12-02": {
       "symbol": "ARE",
@@ -4349,8 +4349,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-03T18:38:50.377273+00:00",
-    "lastCheckEt": "2026-12-03T13:38:50.375649-05:00",
+    "lastCheckAt": "2026-12-03T18:39:50.482868+00:00",
+    "lastCheckEt": "2026-12-03T13:39:50.441115-05:00",
     "status": "ok"
   }
 }
