@@ -3004,5 +3004,19 @@
     "contracts": 179,
     "needsRobinhoodPricing": false,
     "reason": "eod"
+  },
+  {
+    "id": "BIIB_2026-12-03_entry_2026-12-03T15:43:53.689221+00:00",
+    "tradeId": "BIIB_2026-12-03",
+    "action": "entry",
+    "createdAt": "2026-12-03T15:43:53.689225+00:00",
+    "symbol": "BIIB",
+    "direction": "long",
+    "optionSymbol": "BIIB261204C00295000",
+    "contracts": 6,
+    "optionEntryPriceAtScreen": 7.7,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 295.42,
+    "allocDollar": 5013.93
   }
 ]
