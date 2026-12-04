@@ -3116,5 +3116,19 @@
     "contracts": 5,
     "needsRobinhoodPricing": false,
     "reason": "eod"
+  },
+  {
+    "id": "S_2026-12-04_entry_2026-12-04T18:47:53.902451+00:00",
+    "tradeId": "S_2026-12-04",
+    "action": "entry",
+    "createdAt": "2026-12-04T18:47:53.902455+00:00",
+    "symbol": "S",
+    "direction": "long",
+    "optionSymbol": "S261204C00032000",
+    "contracts": 314,
+    "optionEntryPriceAtScreen": 0.2,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 31.831,
+    "allocDollar": 6290.71
   }
 ]
