@@ -1221,5 +1221,21 @@
     "direction": "short",
     "stockEntryPrice": 10.375,
     "allocDollar": 51.12
+  },
+  {
+    "id": "PATH_2026-12-04_exit_close_all_2026-12-04T20:55:13.146782+00:00",
+    "tradeId": "PATH_2026-12-04",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-04T20:55:13.146786+00:00",
+    "symbol": "PATH",
+    "reason": "eod"
+  },
+  {
+    "id": "S_2026-12-04_exit_close_all_2026-12-04T20:55:13.331985+00:00",
+    "tradeId": "S_2026-12-04",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-04T20:55:13.331989+00:00",
+    "symbol": "S",
+    "reason": "eod"
   }
 ]
