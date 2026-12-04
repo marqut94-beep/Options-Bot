@@ -3130,5 +3130,27 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 10.375,
     "allocDollar": 5444.34
+  },
+  {
+    "id": "PATH_2026-12-04_exit_close_all_2026-12-04T20:55:50.783167+00:00",
+    "tradeId": "PATH_2026-12-04",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-04T20:55:50.783172+00:00",
+    "symbol": "PATH",
+    "optionSymbol": "PATH261204P00010500",
+    "contracts": 320,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "S_2026-12-04_exit_close_all_2026-12-04T20:55:51.183840+00:00",
+    "tradeId": "S_2026-12-04",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-04T20:55:51.183844+00:00",
+    "symbol": "S",
+    "optionSymbol": "S261204C00032000",
+    "contracts": 314,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
