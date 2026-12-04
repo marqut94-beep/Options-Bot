@@ -1,5 +1,23 @@
 {
   "trades": {
+    "PATH_2026-12-04": {
+      "symbol": "PATH",
+      "date": "2026-12-04",
+      "direction": "short",
+      "entryTime": "2026-12-04T19:34:00Z",
+      "entryPrice": 10.375,
+      "shares": 5,
+      "convictionScore": 0.0149,
+      "allocDollar": 51.12,
+      "stopPrice": 10.686250000000001,
+      "targetPrice": 9.959999999999999,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0893,
+      "pctChangeAtScreen": -3.0374,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "S_2026-12-04": {
       "symbol": "S",
       "date": "2026-12-04",
@@ -17,10 +35,10 @@
       "pctChangeAtScreen": 8.973,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 32.085,
-      "lastPriceAt": "2026-12-04T19:33:00Z",
-      "unrealizedDollar": 0.51,
-      "unrealizedPct": 0.798
+      "lastPrice": 32.1,
+      "lastPriceAt": "2026-12-04T19:34:00Z",
+      "unrealizedDollar": 0.54,
+      "unrealizedPct": 0.8451
     },
     "HRL_2026-12-03": {
       "symbol": "HRL",
@@ -1797,8 +1815,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-04T19:34:12.893226+00:00",
-    "lastCheckEt": "2026-12-04T14:34:12.892451-05:00",
+    "lastCheckAt": "2026-12-04T19:35:12.869455+00:00",
+    "lastCheckEt": "2026-12-04T14:35:12.868653-05:00",
     "status": "ok"
   }
 }
