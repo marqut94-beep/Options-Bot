@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-04T18:47:53.902427+00:00",
       "optionContracts": 314,
       "optionPricedVia": "trade",
-      "lastPrice": 31.831,
-      "lastPriceAt": "2026-12-04T18:46:00Z",
-      "unrealizedDollar": 0.0,
-      "unrealizedPct": 0.0
+      "lastPrice": 31.78,
+      "lastPriceAt": "2026-12-04T18:48:00Z",
+      "unrealizedDollar": -10.1,
+      "unrealizedPct": -0.1602
     },
     "LSCC_2026-12-03": {
       "symbol": "LSCC",
@@ -4407,8 +4407,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-04T18:47:57.740382+00:00",
-    "lastCheckEt": "2026-12-04T13:47:57.698383-05:00",
+    "lastCheckAt": "2026-12-04T18:49:50.320663+00:00",
+    "lastCheckEt": "2026-12-04T13:49:50.282943-05:00",
     "status": "ok"
   }
 }
