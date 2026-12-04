@@ -1,5 +1,29 @@
 {
   "trades": {
+    "S_2026-12-04": {
+      "symbol": "S",
+      "date": "2026-12-04",
+      "direction": "long",
+      "entryTime": "2026-12-04T18:46:00Z",
+      "entryPrice": 31.831,
+      "shares": 198,
+      "convictionScore": 0.1721,
+      "allocDollar": 6290.71,
+      "stopPrice": 30.87607,
+      "targetPrice": 33.10424,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 4.0651,
+      "pctChangeAtScreen": 8.973,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "S261204C00032000",
+      "optionStrike": "32",
+      "optionExpiration": "2026-12-04",
+      "optionEntryPrice": 0.2,
+      "optionEntryTime": "2026-12-04T18:47:53.902427+00:00",
+      "optionContracts": 314,
+      "optionPricedVia": "trade"
+    },
     "LSCC_2026-12-03": {
       "symbol": "LSCC",
       "date": "2026-12-03",
@@ -4379,8 +4403,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-04T18:45:50.883060+00:00",
-    "lastCheckEt": "2026-12-04T13:45:50.845223-05:00",
+    "lastCheckAt": "2026-12-04T18:47:50.323644+00:00",
+    "lastCheckEt": "2026-12-04T13:47:50.309875-05:00",
     "status": "ok"
   }
 }
