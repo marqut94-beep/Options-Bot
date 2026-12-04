@@ -3116,5 +3116,19 @@
     "contracts": 5,
     "needsRobinhoodPricing": false,
     "reason": "eod"
+  },
+  {
+    "id": "PATH_2026-12-04_entry_2026-12-04T19:35:07.934251+00:00",
+    "tradeId": "PATH_2026-12-04",
+    "action": "entry",
+    "createdAt": "2026-12-04T19:35:07.934254+00:00",
+    "symbol": "PATH",
+    "direction": "short",
+    "optionSymbol": "PATH261204P00010500",
+    "contracts": 320,
+    "optionEntryPriceAtScreen": 0.17,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 10.375,
+    "allocDollar": 5444.34
   }
 ]
