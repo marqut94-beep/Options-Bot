@@ -11,7 +11,7 @@
       "allocDollar": 51.12,
       "stopPrice": 10.686250000000001,
       "targetPrice": 9.959999999999999,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0893,
       "pctChangeAtScreen": -3.0374,
@@ -20,7 +20,12 @@
       "lastPrice": 10.345,
       "lastPriceAt": "2026-12-04T20:53:00Z",
       "unrealizedDollar": 0.15,
-      "unrealizedPct": 0.2892
+      "unrealizedPct": 0.2892,
+      "exitTime": "2026-12-04T20:55:50.092145+00:00",
+      "exitPrice": 10.355,
+      "exitReason": "eod",
+      "returnPct": 0.1928,
+      "dollarPnl": 0.1
     },
     "S_2026-12-04": {
       "symbol": "S",
@@ -33,7 +38,7 @@
       "allocDollar": 55.66,
       "stopPrice": 30.87607,
       "targetPrice": 33.10424,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.453,
       "pctChangeAtScreen": 8.973,
@@ -42,7 +47,12 @@
       "lastPrice": 31.835,
       "lastPriceAt": "2026-12-04T20:53:00Z",
       "unrealizedDollar": 0.01,
-      "unrealizedPct": 0.0126
+      "unrealizedPct": 0.0126,
+      "exitTime": "2026-12-04T20:55:50.310145+00:00",
+      "exitPrice": 31.805,
+      "exitReason": "eod",
+      "returnPct": -0.0817,
+      "dollarPnl": -0.05
     },
     "HRL_2026-12-03": {
       "symbol": "HRL",
@@ -1815,8 +1825,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-04T20:54:49.991437+00:00",
-    "lastCheckEt": "2026-12-04T15:54:49.974552-05:00",
+    "lastCheckAt": "2026-12-04T20:55:49.861060+00:00",
+    "lastCheckEt": "2026-12-04T15:55:49.860350-05:00",
     "status": "ok"
   }
 }
