@@ -17,10 +17,10 @@
       "pctChangeAtScreen": 8.973,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 32.1095,
-      "lastPriceAt": "2026-12-04T19:03:00Z",
-      "unrealizedDollar": 0.56,
-      "unrealizedPct": 0.8749
+      "lastPrice": 32.135,
+      "lastPriceAt": "2026-12-04T19:04:00Z",
+      "unrealizedDollar": 0.61,
+      "unrealizedPct": 0.955
     },
     "HRL_2026-12-03": {
       "symbol": "HRL",
@@ -1793,8 +1793,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-04T19:04:49.960063+00:00",
-    "lastCheckEt": "2026-12-04T14:04:49.959314-05:00",
+    "lastCheckAt": "2026-12-04T19:05:49.914951+00:00",
+    "lastCheckEt": "2026-12-04T14:05:49.914172-05:00",
     "status": "ok"
   }
 }
