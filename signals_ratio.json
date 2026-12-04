@@ -1211,5 +1211,15 @@
     "direction": "long",
     "stockEntryPrice": 31.831,
     "allocDollar": 55.66
+  },
+  {
+    "id": "PATH_2026-12-04_entry_2026-12-04T19:35:16.169931+00:00",
+    "tradeId": "PATH_2026-12-04",
+    "action": "entry",
+    "createdAt": "2026-12-04T19:35:16.169943+00:00",
+    "symbol": "PATH",
+    "direction": "short",
+    "stockEntryPrice": 10.375,
+    "allocDollar": 51.12
   }
 ]
