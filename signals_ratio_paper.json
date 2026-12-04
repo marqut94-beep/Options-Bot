@@ -1099,5 +1099,15 @@
     "symbol": "HRL",
     "stockEntryPrice": 18.855,
     "reason": "stop"
+  },
+  {
+    "id": "S_2026-12-04_entry_2026-12-04T18:47:53.077867+00:00",
+    "tradeId": "S_2026-12-04",
+    "action": "entry",
+    "createdAt": "2026-12-04T18:47:53.077878+00:00",
+    "symbol": "S",
+    "direction": "long",
+    "stockEntryPrice": 31.831,
+    "allocDollar": 55.66
   }
 ]
