@@ -3180,5 +3180,27 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 93.1,
     "allocDollar": 5002.46
+  },
+  {
+    "id": "OLLI_2026-12-08_exit_close_all_2026-12-08T20:55:50.596621+00:00",
+    "tradeId": "OLLI_2026-12-08",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-08T20:55:50.596625+00:00",
+    "symbol": "OLLI",
+    "optionSymbol": null,
+    "contracts": null,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "JKHY_2026-12-08_exit_close_all_2026-12-08T20:55:50.800669+00:00",
+    "tradeId": "JKHY_2026-12-08",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-08T20:55:50.800673+00:00",
+    "symbol": "JKHY",
+    "optionSymbol": null,
+    "contracts": null,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
