@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-08T18:43:54.435979+00:00",
       "optionContracts": null,
       "optionPricedVia": null,
-      "lastPrice": 93.72,
-      "lastPriceAt": "2026-12-08T19:02:00Z",
-      "unrealizedDollar": 33.48,
-      "unrealizedPct": 0.666
+      "lastPrice": 93.75,
+      "lastPriceAt": "2026-12-08T19:03:00Z",
+      "unrealizedDollar": 35.1,
+      "unrealizedPct": 0.6982
     },
     "JKHY_2026-12-08": {
       "symbol": "JKHY",
@@ -51,10 +51,10 @@
       "optionEntryTime": "2026-12-08T18:22:06.987887+00:00",
       "optionContracts": null,
       "optionPricedVia": null,
-      "lastPrice": 162.52,
-      "lastPriceAt": "2026-12-08T19:02:00Z",
-      "unrealizedDollar": -11.47,
-      "unrealizedPct": -0.2282
+      "lastPrice": 162.53,
+      "lastPriceAt": "2026-12-08T19:03:00Z",
+      "unrealizedDollar": -11.78,
+      "unrealizedPct": -0.2344
     },
     "PATH_2026-12-04": {
       "symbol": "PATH",
@@ -4507,8 +4507,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-08T19:03:50.409153+00:00",
-    "lastCheckEt": "2026-12-08T14:03:50.383297-05:00",
+    "lastCheckAt": "2026-12-08T19:04:50.349019+00:00",
+    "lastCheckEt": "2026-12-08T14:04:50.311271-05:00",
     "status": "ok"
   }
 }
