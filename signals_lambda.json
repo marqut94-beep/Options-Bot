@@ -3152,5 +3152,19 @@
     "contracts": 314,
     "needsRobinhoodPricing": false,
     "reason": "eod"
+  },
+  {
+    "id": "JKHY_2026-12-08_entry_2026-12-08T18:22:06.987909+00:00",
+    "tradeId": "JKHY_2026-12-08",
+    "action": "entry",
+    "createdAt": "2026-12-08T18:22:06.987913+00:00",
+    "symbol": "JKHY",
+    "direction": "short",
+    "optionSymbol": null,
+    "contracts": null,
+    "optionEntryPriceAtScreen": null,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 162.15,
+    "allocDollar": 5027.23
   }
 ]
