@@ -3166,5 +3166,19 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 162.15,
     "allocDollar": 5027.23
+  },
+  {
+    "id": "OLLI_2026-12-08_entry_2026-12-08T18:43:54.436002+00:00",
+    "tradeId": "OLLI_2026-12-08",
+    "action": "entry",
+    "createdAt": "2026-12-08T18:43:54.436006+00:00",
+    "symbol": "OLLI",
+    "direction": "long",
+    "optionSymbol": null,
+    "contracts": null,
+    "optionEntryPriceAtScreen": null,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 93.1,
+    "allocDollar": 5002.46
   }
 ]
