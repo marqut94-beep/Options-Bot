@@ -1,5 +1,29 @@
 {
   "trades": {
+    "JKHY_2026-12-08": {
+      "symbol": "JKHY",
+      "date": "2026-12-08",
+      "direction": "short",
+      "entryTime": "2026-12-08T18:21:00Z",
+      "entryPrice": 162.15,
+      "shares": 31,
+      "convictionScore": 0.0036,
+      "allocDollar": 5027.23,
+      "stopPrice": 167.0145,
+      "targetPrice": 155.664,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0436,
+      "pctChangeAtScreen": -6.0,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": null,
+      "optionStrike": null,
+      "optionExpiration": null,
+      "optionEntryPrice": null,
+      "optionEntryTime": "2026-12-08T18:22:06.987887+00:00",
+      "optionContracts": null,
+      "optionPricedVia": null
+    },
     "PATH_2026-12-04": {
       "symbol": "PATH",
       "date": "2026-12-04",
@@ -4451,8 +4475,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-08T18:19:56.269227+00:00",
-    "lastCheckEt": "2026-12-08T13:19:56.267568-05:00",
+    "lastCheckAt": "2026-12-08T18:22:03.548954+00:00",
+    "lastCheckEt": "2026-12-08T13:22:03.547188-05:00",
     "status": "ok"
   }
 }
