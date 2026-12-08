@@ -11,7 +11,7 @@
       "allocDollar": 5002.46,
       "stopPrice": 90.30699999999999,
       "targetPrice": 96.824,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0039,
       "pctChangeAtScreen": 6.2543,
@@ -26,7 +26,12 @@
       "lastPrice": 92.805,
       "lastPriceAt": "2026-12-08T20:53:00Z",
       "unrealizedDollar": -15.93,
-      "unrealizedPct": -0.3169
+      "unrealizedPct": -0.3169,
+      "exitTime": "2026-12-08T20:55:50.596593+00:00",
+      "exitPrice": 92.57,
+      "exitReason": "eod",
+      "returnPct": -0.5693,
+      "dollarPnl": -28.62
     },
     "JKHY_2026-12-08": {
       "symbol": "JKHY",
@@ -39,7 +44,7 @@
       "allocDollar": 5027.23,
       "stopPrice": 167.0145,
       "targetPrice": 155.664,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0436,
       "pctChangeAtScreen": -6.0,
@@ -54,7 +59,12 @@
       "lastPrice": 162.62,
       "lastPriceAt": "2026-12-08T20:53:00Z",
       "unrealizedDollar": -14.57,
-      "unrealizedPct": -0.2899
+      "unrealizedPct": -0.2899,
+      "exitTime": "2026-12-08T20:55:50.800640+00:00",
+      "exitPrice": 162.975,
+      "exitReason": "eod",
+      "returnPct": -0.5088,
+      "dollarPnl": -25.57
     },
     "PATH_2026-12-04": {
       "symbol": "PATH",
@@ -4507,8 +4517,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-08T20:54:50.515534+00:00",
-    "lastCheckEt": "2026-12-08T15:54:50.513773-05:00",
+    "lastCheckAt": "2026-12-08T20:55:50.376155+00:00",
+    "lastCheckEt": "2026-12-08T15:55:50.374413-05:00",
     "status": "ok"
   }
 }
