@@ -1275,5 +1275,13 @@
     "symbol": "PLAB",
     "partialExitPct": 0.1,
     "reason": "target"
+  },
+  {
+    "id": "CHWY_2026-12-09_exit_close_all_2026-12-09T18:18:13.276681+00:00",
+    "tradeId": "CHWY_2026-12-09",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-09T18:18:13.276685+00:00",
+    "symbol": "CHWY",
+    "reason": "floor"
   }
 ]
