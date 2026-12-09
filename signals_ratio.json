@@ -1247,5 +1247,15 @@
     "direction": "long",
     "stockEntryPrice": 25.995,
     "allocDollar": 50.26
+  },
+  {
+    "id": "PLAB_2026-12-09_entry_2026-12-09T15:45:16.385028+00:00",
+    "tradeId": "PLAB_2026-12-09",
+    "action": "entry",
+    "createdAt": "2026-12-09T15:45:16.385040+00:00",
+    "symbol": "PLAB",
+    "direction": "short",
+    "stockEntryPrice": 20.385,
+    "allocDollar": 51.43
   }
 ]
