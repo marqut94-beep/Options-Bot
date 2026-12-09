@@ -22,7 +22,11 @@
       "optionEntryPrice": null,
       "optionEntryTime": "2026-12-09T15:46:54.234883+00:00",
       "optionContracts": null,
-      "optionPricedVia": null
+      "optionPricedVia": null,
+      "lastPrice": 20.32,
+      "lastPriceAt": "2026-12-09T15:45:00Z",
+      "unrealizedDollar": 0.0,
+      "unrealizedPct": 0.0
     },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
@@ -4569,8 +4573,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T15:46:50.574500+00:00",
-    "lastCheckEt": "2026-12-09T10:46:50.544674-05:00",
+    "lastCheckAt": "2026-12-09T15:46:59.347576+00:00",
+    "lastCheckEt": "2026-12-09T10:46:59.328419-05:00",
     "status": "ok"
   }
 }
