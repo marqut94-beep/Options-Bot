@@ -3242,5 +3242,16 @@
     "needsRobinhoodPricing": false,
     "partialExitPct": 0.1,
     "reason": "target"
+  },
+  {
+    "id": "CHWY_2026-12-09_exit_close_all_2026-12-09T19:50:51.065068+00:00",
+    "tradeId": "CHWY_2026-12-09",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-09T19:50:51.065071+00:00",
+    "symbol": "CHWY",
+    "optionSymbol": "CHWY261211C00026500",
+    "contracts": 67,
+    "needsRobinhoodPricing": false,
+    "reason": "stop"
   }
 ]
