@@ -1,5 +1,23 @@
 {
   "trades": {
+    "CHWY_2026-12-09": {
+      "symbol": "CHWY",
+      "date": "2026-12-09",
+      "direction": "long",
+      "entryTime": "2026-12-09T15:20:00Z",
+      "entryPrice": 25.995,
+      "shares": 2,
+      "convictionScore": 0.0035,
+      "allocDollar": 50.26,
+      "stopPrice": 25.21515,
+      "targetPrice": 27.0348,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0211,
+      "pctChangeAtScreen": 5.2429,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "PATH_2026-12-04": {
       "symbol": "PATH",
       "date": "2026-12-04",
@@ -1829,8 +1847,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T15:20:20.336084+00:00",
-    "lastCheckEt": "2026-12-09T10:20:20.335309-05:00",
+    "lastCheckAt": "2026-12-09T15:21:12.831837+00:00",
+    "lastCheckEt": "2026-12-09T10:21:12.831034-05:00",
     "status": "ok"
   }
 }
