@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-09T20:26:54.061619+00:00",
       "optionContracts": 5,
       "optionPricedVia": "trade",
-      "lastPrice": 207.43,
-      "lastPriceAt": "2026-12-09T20:27:00Z",
-      "unrealizedDollar": 1.68,
-      "unrealizedPct": 0.0337
+      "lastPrice": 207.63,
+      "lastPriceAt": "2026-12-09T20:28:00Z",
+      "unrealizedDollar": -3.12,
+      "unrealizedPct": -0.0627
     },
     "PLAB_2026-12-09": {
       "symbol": "PLAB",
@@ -51,10 +51,10 @@
       "optionEntryTime": "2026-12-09T15:46:54.234883+00:00",
       "optionContracts": null,
       "optionPricedVia": null,
-      "lastPrice": 18.95,
-      "lastPriceAt": "2026-12-09T20:27:00Z",
-      "unrealizedDollar": 329.94,
-      "unrealizedPct": 6.469,
+      "lastPrice": 19.005,
+      "lastPriceAt": "2026-12-09T20:28:00Z",
+      "unrealizedDollar": 317.51,
+      "unrealizedPct": 6.2253,
       "partialExitPrice": 19.5072,
       "partialExitTime": "2026-12-09T17:56:00Z",
       "partialDollarPnl": 20.32,
@@ -4618,8 +4618,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T20:28:52.448888+00:00",
-    "lastCheckEt": "2026-12-09T15:28:52.407086-05:00",
+    "lastCheckAt": "2026-12-09T20:29:50.359933+00:00",
+    "lastCheckEt": "2026-12-09T15:29:50.358233-05:00",
     "status": "ok"
   }
 }
