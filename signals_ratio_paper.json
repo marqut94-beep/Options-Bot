@@ -1139,5 +1139,14 @@
     "direction": "short",
     "stockEntryPrice": 20.385,
     "allocDollar": 51.43
+  },
+  {
+    "id": "CHWY_2026-12-09_exit_close_partial_2026-12-09T17:27:50.373731+00:00",
+    "tradeId": "CHWY_2026-12-09",
+    "action": "exit_close_partial",
+    "createdAt": "2026-12-09T17:27:50.373746+00:00",
+    "symbol": "CHWY",
+    "partialExitPct": 0.1,
+    "reason": "target"
   }
 ]
