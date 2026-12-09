@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-09T15:46:54.234883+00:00",
       "optionContracts": null,
       "optionPricedVia": null,
-      "lastPrice": 20.35,
-      "lastPriceAt": "2026-12-09T16:11:00Z",
-      "unrealizedDollar": -7.53,
-      "unrealizedPct": -0.1476
+      "lastPrice": 20.3542,
+      "lastPriceAt": "2026-12-09T16:12:00Z",
+      "unrealizedDollar": -8.58,
+      "unrealizedPct": -0.1683
     },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
@@ -51,10 +51,10 @@
       "optionEntryTime": "2026-12-09T14:57:54.223858+00:00",
       "optionContracts": 67,
       "optionPricedVia": "trade",
-      "lastPrice": 26.535,
-      "lastPriceAt": "2026-12-09T16:11:00Z",
-      "unrealizedDollar": 36.84,
-      "unrealizedPct": 0.7323
+      "lastPrice": 26.475,
+      "lastPriceAt": "2026-12-09T16:12:00Z",
+      "unrealizedDollar": 25.38,
+      "unrealizedPct": 0.5045
     },
     "OLLI_2026-12-08": {
       "symbol": "OLLI",
@@ -4573,8 +4573,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T16:12:50.495334+00:00",
-    "lastCheckEt": "2026-12-09T11:12:50.493556-05:00",
+    "lastCheckAt": "2026-12-09T16:13:50.453927+00:00",
+    "lastCheckEt": "2026-12-09T11:13:50.439977-05:00",
     "status": "ok"
   }
 }
