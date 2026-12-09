@@ -3230,5 +3230,17 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 20.32,
     "allocDollar": 5094.81
+  },
+  {
+    "id": "PLAB_2026-12-09_exit_close_partial_2026-12-09T17:57:50.628764+00:00",
+    "tradeId": "PLAB_2026-12-09",
+    "action": "exit_close_partial",
+    "createdAt": "2026-12-09T17:57:50.628783+00:00",
+    "symbol": "PLAB",
+    "optionSymbol": null,
+    "contracts": null,
+    "needsRobinhoodPricing": false,
+    "partialExitPct": 0.1,
+    "reason": "target"
   }
 ]
