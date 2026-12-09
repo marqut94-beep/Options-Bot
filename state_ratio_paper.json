@@ -17,10 +17,10 @@
       "pctChangeAtScreen": -5.3841,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 19.99,
-      "lastPriceAt": "2026-12-09T16:58:00Z",
-      "unrealizedDollar": 1.19,
-      "unrealizedPct": 1.9377
+      "lastPrice": 19.93,
+      "lastPriceAt": "2026-12-09T16:59:00Z",
+      "unrealizedDollar": 1.37,
+      "unrealizedPct": 2.232
     },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
@@ -39,10 +39,10 @@
       "pctChangeAtScreen": 5.2429,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 26.565,
-      "lastPriceAt": "2026-12-09T16:58:00Z",
-      "unrealizedDollar": 1.14,
-      "unrealizedPct": 2.1927
+      "lastPrice": 26.53,
+      "lastPriceAt": "2026-12-09T16:59:00Z",
+      "unrealizedDollar": 1.07,
+      "unrealizedPct": 2.0581
     },
     "PATH_2026-12-04": {
       "symbol": "PATH",
@@ -1869,8 +1869,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T16:59:49.928458+00:00",
-    "lastCheckEt": "2026-12-09T11:59:49.919479-05:00",
+    "lastCheckAt": "2026-12-09T17:00:50.689184+00:00",
+    "lastCheckEt": "2026-12-09T12:00:50.668056-05:00",
     "status": "ok"
   }
 }
