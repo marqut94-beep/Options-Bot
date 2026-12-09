@@ -3253,19 +3253,5 @@
     "contracts": 67,
     "needsRobinhoodPricing": false,
     "reason": "stop"
-  },
-  {
-    "id": "ADBE_2026-12-09_entry_2026-12-09T20:26:54.061643+00:00",
-    "tradeId": "ADBE_2026-12-09",
-    "action": "entry",
-    "createdAt": "2026-12-09T20:26:54.061645+00:00",
-    "symbol": "ADBE",
-    "direction": "short",
-    "optionSymbol": "ADBE261211P00207500",
-    "contracts": 5,
-    "optionEntryPriceAtScreen": 9.86,
-    "needsRobinhoodPricing": false,
-    "stockEntryPrice": 207.5,
-    "allocDollar": 5001.72
   }
 ]
