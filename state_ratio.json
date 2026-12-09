@@ -17,10 +17,10 @@
       "pctChangeAtScreen": -5.3841,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 19.8019,
-      "lastPriceAt": "2026-12-09T17:25:00Z",
-      "unrealizedDollar": 1.75,
-      "unrealizedPct": 2.8604
+      "lastPrice": 19.74,
+      "lastPriceAt": "2026-12-09T17:26:00Z",
+      "unrealizedDollar": 1.94,
+      "unrealizedPct": 3.1641
     },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
@@ -34,7 +34,7 @@
       "stopPrice": 25.21515,
       "targetPrice": 27.0348,
       "status": "open",
-      "partialTaken": false,
+      "partialTaken": true,
       "relVol": 2.0211,
       "pctChangeAtScreen": 5.2429,
       "dataSource": "alpaca-sip",
@@ -42,7 +42,14 @@
       "lastPrice": 26.975,
       "lastPriceAt": "2026-12-09T17:25:00Z",
       "unrealizedDollar": 1.96,
-      "unrealizedPct": 3.77
+      "unrealizedPct": 3.77,
+      "partialExitPrice": 27.0348,
+      "partialExitTime": "2026-12-09T17:26:00Z",
+      "partialDollarPnl": 1.04,
+      "sharesPartial": 1,
+      "sharesRemainder": 1,
+      "remainderFloor": 26.5149,
+      "remainderTarget": 28.594500000000004
     },
     "PATH_2026-12-04": {
       "symbol": "PATH",
@@ -1873,8 +1880,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T17:26:12.902134+00:00",
-    "lastCheckEt": "2026-12-09T12:26:12.901343-05:00",
+    "lastCheckAt": "2026-12-09T17:27:12.964679+00:00",
+    "lastCheckEt": "2026-12-09T12:27:12.963891-05:00",
     "status": "ok"
   }
 }
