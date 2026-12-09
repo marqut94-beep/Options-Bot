@@ -17,10 +17,10 @@
       "pctChangeAtScreen": -5.3841,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 19.6799,
-      "lastPriceAt": "2026-12-09T17:35:00Z",
-      "unrealizedDollar": 2.12,
-      "unrealizedPct": 3.4589
+      "lastPrice": 19.7407,
+      "lastPriceAt": "2026-12-09T17:36:00Z",
+      "unrealizedDollar": 1.93,
+      "unrealizedPct": 3.1607
     },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
@@ -39,10 +39,10 @@
       "pctChangeAtScreen": 5.2429,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 26.9199,
-      "lastPriceAt": "2026-12-09T17:35:00Z",
-      "unrealizedDollar": 1.96,
-      "unrealizedPct": 3.7794,
+      "lastPrice": 26.895,
+      "lastPriceAt": "2026-12-09T17:36:00Z",
+      "unrealizedDollar": 1.94,
+      "unrealizedPct": 3.7315,
       "partialExitPrice": 27.0348,
       "partialExitTime": "2026-12-09T17:26:00Z",
       "partialDollarPnl": 1.04,
@@ -1880,8 +1880,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T17:36:12.900424+00:00",
-    "lastCheckEt": "2026-12-09T12:36:12.895627-05:00",
+    "lastCheckAt": "2026-12-09T17:37:12.806395+00:00",
+    "lastCheckEt": "2026-12-09T12:37:12.805587-05:00",
     "status": "ok"
   }
 }
