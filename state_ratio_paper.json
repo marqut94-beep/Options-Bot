@@ -1,5 +1,23 @@
 {
   "trades": {
+    "PLAB_2026-12-09": {
+      "symbol": "PLAB",
+      "date": "2026-12-09",
+      "direction": "short",
+      "entryTime": "2026-12-09T15:44:00Z",
+      "entryPrice": 20.385,
+      "shares": 3,
+      "convictionScore": 0.019,
+      "allocDollar": 51.43,
+      "stopPrice": 20.996550000000003,
+      "targetPrice": 19.5696,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.1141,
+      "pctChangeAtScreen": -5.3841,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
       "date": "2026-12-09",
@@ -17,10 +35,10 @@
       "pctChangeAtScreen": 5.2429,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 26.25,
-      "lastPriceAt": "2026-12-09T15:43:00Z",
-      "unrealizedDollar": 0.51,
-      "unrealizedPct": 0.981
+      "lastPrice": 26.2601,
+      "lastPriceAt": "2026-12-09T15:44:00Z",
+      "unrealizedDollar": 0.53,
+      "unrealizedPct": 1.0198
     },
     "PATH_2026-12-04": {
       "symbol": "PATH",
@@ -1847,8 +1865,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T15:44:50.010018+00:00",
-    "lastCheckEt": "2026-12-09T10:44:50.009452-05:00",
+    "lastCheckAt": "2026-12-09T15:45:49.990516+00:00",
+    "lastCheckEt": "2026-12-09T10:45:49.989931-05:00",
     "status": "ok"
   }
 }
