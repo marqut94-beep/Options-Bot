@@ -3253,5 +3253,27 @@
     "contracts": 67,
     "needsRobinhoodPricing": false,
     "reason": "stop"
+  },
+  {
+    "id": "ADBE_2026-12-09_exit_close_all_2026-12-09T20:55:50.830217+00:00",
+    "tradeId": "ADBE_2026-12-09",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-09T20:55:50.830221+00:00",
+    "symbol": "ADBE",
+    "optionSymbol": "ADBE261211P00207500",
+    "contracts": 5,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "PLAB_2026-12-09_exit_close_all_2026-12-09T20:55:50.995085+00:00",
+    "tradeId": "PLAB_2026-12-09",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-09T20:55:50.995089+00:00",
+    "symbol": "PLAB",
+    "optionSymbol": null,
+    "contracts": null,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
