@@ -12,7 +12,7 @@
       "stopPrice": 20.996550000000003,
       "targetPrice": 19.5696,
       "status": "open",
-      "partialTaken": false,
+      "partialTaken": true,
       "relVol": 2.1141,
       "pctChangeAtScreen": -5.3841,
       "dataSource": "alpaca-sip",
@@ -20,7 +20,14 @@
       "lastPrice": 19.585,
       "lastPriceAt": "2026-12-09T17:55:00Z",
       "unrealizedDollar": 2.4,
-      "unrealizedPct": 3.9245
+      "unrealizedPct": 3.9245,
+      "partialExitPrice": 19.5696,
+      "partialExitTime": "2026-12-09T17:56:00Z",
+      "partialDollarPnl": 0.82,
+      "sharesPartial": 1,
+      "sharesRemainder": 2,
+      "remainderFloor": 19.9773,
+      "remainderTarget": 18.346500000000002
     },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
@@ -39,10 +46,10 @@
       "pctChangeAtScreen": 5.2429,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 27.085,
-      "lastPriceAt": "2026-12-09T17:55:00Z",
-      "unrealizedDollar": 2.13,
-      "unrealizedPct": 4.0969,
+      "lastPrice": 26.995,
+      "lastPriceAt": "2026-12-09T17:56:00Z",
+      "unrealizedDollar": 2.04,
+      "unrealizedPct": 3.9238,
       "partialExitPrice": 27.0348,
       "partialExitTime": "2026-12-09T17:26:00Z",
       "partialDollarPnl": 1.04,
@@ -1880,8 +1887,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T17:56:12.848754+00:00",
-    "lastCheckEt": "2026-12-09T12:56:12.847976-05:00",
+    "lastCheckAt": "2026-12-09T17:57:12.757532+00:00",
+    "lastCheckEt": "2026-12-09T12:57:12.756749-05:00",
     "status": "ok"
   }
 }
