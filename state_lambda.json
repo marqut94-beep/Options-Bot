@@ -11,7 +11,7 @@
       "allocDollar": 5001.72,
       "stopPrice": 213.725,
       "targetPrice": 199.2,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0028,
       "pctChangeAtScreen": -4.751,
@@ -26,7 +26,15 @@
       "lastPrice": 207.54,
       "lastPriceAt": "2026-12-09T20:53:00Z",
       "unrealizedDollar": -0.96,
-      "unrealizedPct": -0.0193
+      "unrealizedPct": -0.0193,
+      "optionExitPrice": 10,
+      "optionExitTime": "2026-12-09T20:55:50.830166+00:00",
+      "optionReturnPct": 1.4199,
+      "exitTime": "2026-12-09T20:55:50.830203+00:00",
+      "exitPrice": 208.12,
+      "exitReason": "eod",
+      "returnPct": -0.2988,
+      "dollarPnl": -14.88
     },
     "PLAB_2026-12-09": {
       "symbol": "PLAB",
@@ -39,7 +47,7 @@
       "allocDollar": 5094.81,
       "stopPrice": 20.9296,
       "targetPrice": 19.5072,
-      "status": "open",
+      "status": "closed",
       "partialTaken": true,
       "relVol": 2.1517,
       "pctChangeAtScreen": -5.6858,
@@ -63,7 +71,12 @@
       "remainderFloor": 19.9136,
       "remainderTarget": 17.8816,
       "optionContractsPartial": null,
-      "optionContractsRemainder": null
+      "optionContractsRemainder": null,
+      "exitTime": "2026-12-09T20:55:50.995054+00:00",
+      "exitPrice": 19.23,
+      "exitReason": "eod",
+      "returnPct": 5.2283,
+      "dollarPnl": 266.66
     },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
@@ -4618,8 +4631,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T20:54:50.299335+00:00",
-    "lastCheckEt": "2026-12-09T15:54:50.297650-05:00",
+    "lastCheckAt": "2026-12-09T20:55:50.394676+00:00",
+    "lastCheckEt": "2026-12-09T15:55:50.392972-05:00",
     "status": "ok"
   }
 }
