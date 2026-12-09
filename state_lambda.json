@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-09T15:46:54.234883+00:00",
       "optionContracts": null,
       "optionPricedVia": null,
-      "lastPrice": 19.065,
-      "lastPriceAt": "2026-12-09T19:43:00Z",
-      "unrealizedDollar": 303.95,
-      "unrealizedPct": 5.9594,
+      "lastPrice": 19.12,
+      "lastPriceAt": "2026-12-09T19:45:00Z",
+      "unrealizedDollar": 291.52,
+      "unrealizedPct": 5.7157,
       "partialExitPrice": 19.5072,
       "partialExitTime": "2026-12-09T17:56:00Z",
       "partialDollarPnl": 20.32,
@@ -60,10 +60,10 @@
       "optionEntryTime": "2026-12-09T14:57:54.223858+00:00",
       "optionContracts": 67,
       "optionPricedVia": "trade",
-      "lastPrice": 26.0195,
-      "lastPriceAt": "2026-12-09T19:43:00Z",
-      "unrealizedDollar": -61.62,
-      "unrealizedPct": -1.2247
+      "lastPrice": 26.06,
+      "lastPriceAt": "2026-12-09T19:45:00Z",
+      "unrealizedDollar": -53.88,
+      "unrealizedPct": -1.0709
     },
     "OLLI_2026-12-08": {
       "symbol": "OLLI",
@@ -4582,8 +4582,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T19:44:59.555694+00:00",
-    "lastCheckEt": "2026-12-09T14:44:59.554028-05:00",
+    "lastCheckAt": "2026-12-09T19:46:50.461702+00:00",
+    "lastCheckEt": "2026-12-09T14:46:50.411861-05:00",
     "status": "ok"
   }
 }
