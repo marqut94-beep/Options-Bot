@@ -1,5 +1,29 @@
 {
   "trades": {
+    "ADBE_2026-12-09": {
+      "symbol": "ADBE",
+      "date": "2026-12-09",
+      "direction": "short",
+      "entryTime": "2026-12-09T20:25:00Z",
+      "entryPrice": 207.5,
+      "shares": 24,
+      "convictionScore": 0.0002,
+      "allocDollar": 5001.72,
+      "stopPrice": 213.725,
+      "targetPrice": 199.2,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0028,
+      "pctChangeAtScreen": -4.751,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "ADBE261211P00207500",
+      "optionStrike": "207.5",
+      "optionExpiration": "2026-12-11",
+      "optionEntryPrice": 9.86,
+      "optionEntryTime": "2026-12-09T20:26:54.061619+00:00",
+      "optionContracts": 5,
+      "optionPricedVia": "trade"
+    },
     "PLAB_2026-12-09": {
       "symbol": "PLAB",
       "date": "2026-12-09",
@@ -23,10 +47,10 @@
       "optionEntryTime": "2026-12-09T15:46:54.234883+00:00",
       "optionContracts": null,
       "optionPricedVia": null,
-      "lastPrice": 19.15,
-      "lastPriceAt": "2026-12-09T20:24:00Z",
-      "unrealizedDollar": 284.74,
-      "unrealizedPct": 5.5828,
+      "lastPrice": 19.035,
+      "lastPriceAt": "2026-12-09T20:25:00Z",
+      "unrealizedDollar": 310.73,
+      "unrealizedPct": 6.0924,
       "partialExitPrice": 19.5072,
       "partialExitTime": "2026-12-09T17:56:00Z",
       "partialDollarPnl": 20.32,
@@ -4590,8 +4614,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T20:25:04.029548+00:00",
-    "lastCheckEt": "2026-12-09T15:25:03.991750-05:00",
+    "lastCheckAt": "2026-12-09T20:26:50.295411+00:00",
+    "lastCheckEt": "2026-12-09T15:26:50.294042-05:00",
     "status": "ok"
   }
 }
