@@ -11,7 +11,7 @@
       "allocDollar": 51.43,
       "stopPrice": 20.996550000000003,
       "targetPrice": 19.5696,
-      "status": "open",
+      "status": "closed",
       "partialTaken": true,
       "relVol": 2.1141,
       "pctChangeAtScreen": -5.3841,
@@ -27,7 +27,12 @@
       "sharesPartial": 1,
       "sharesRemainder": 2,
       "remainderFloor": 19.9773,
-      "remainderTarget": 18.346500000000002
+      "remainderTarget": 18.346500000000002,
+      "exitTime": "2026-12-09T20:55:12.924494+00:00",
+      "exitPrice": 19.23,
+      "exitReason": "eod",
+      "returnPct": 5.1181,
+      "dollarPnl": 3.13
     },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
@@ -1892,8 +1897,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T20:54:12.872754+00:00",
-    "lastCheckEt": "2026-12-09T15:54:12.872203-05:00",
+    "lastCheckAt": "2026-12-09T20:55:12.723295+00:00",
+    "lastCheckEt": "2026-12-09T15:55:12.722724-05:00",
     "status": "ok"
   }
 }
