@@ -1,5 +1,29 @@
 {
   "trades": {
+    "CHWY_2026-12-09": {
+      "symbol": "CHWY",
+      "date": "2026-12-09",
+      "direction": "long",
+      "entryTime": "2026-12-09T14:56:00Z",
+      "entryPrice": 26.3421,
+      "shares": 191,
+      "convictionScore": 0.0054,
+      "allocDollar": 5040.34,
+      "stopPrice": 25.551837,
+      "targetPrice": 27.395784,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0645,
+      "pctChangeAtScreen": 6.6482,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "CHWY261211C00026500",
+      "optionStrike": "26.5",
+      "optionExpiration": "2026-12-11",
+      "optionEntryPrice": 0.75,
+      "optionEntryTime": "2026-12-09T14:57:54.223858+00:00",
+      "optionContracts": 67,
+      "optionPricedVia": "trade"
+    },
     "OLLI_2026-12-08": {
       "symbol": "OLLI",
       "date": "2026-12-08",
@@ -4517,8 +4541,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T14:56:50.740785+00:00",
-    "lastCheckEt": "2026-12-09T09:56:50.739108-05:00",
+    "lastCheckAt": "2026-12-09T14:57:50.419025+00:00",
+    "lastCheckEt": "2026-12-09T09:57:50.381262-05:00",
     "status": "ok"
   }
 }
