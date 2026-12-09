@@ -1119,5 +1119,15 @@
     "direction": "short",
     "stockEntryPrice": 10.375,
     "allocDollar": 51.12
+  },
+  {
+    "id": "CHWY_2026-12-09_entry_2026-12-09T15:21:52.888541+00:00",
+    "tradeId": "CHWY_2026-12-09",
+    "action": "entry",
+    "createdAt": "2026-12-09T15:21:52.888552+00:00",
+    "symbol": "CHWY",
+    "direction": "long",
+    "stockEntryPrice": 25.995,
+    "allocDollar": 50.26
   }
 ]
