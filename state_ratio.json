@@ -17,10 +17,10 @@
       "pctChangeAtScreen": -5.3841,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 19.515,
-      "lastPriceAt": "2026-12-09T18:16:00Z",
-      "unrealizedDollar": 2.56,
-      "unrealizedPct": 4.1861,
+      "lastPrice": 19.5251,
+      "lastPriceAt": "2026-12-09T18:17:00Z",
+      "unrealizedDollar": 2.54,
+      "unrealizedPct": 4.1531,
       "partialExitPrice": 19.5696,
       "partialExitTime": "2026-12-09T17:56:00Z",
       "partialDollarPnl": 0.82,
@@ -40,7 +40,7 @@
       "allocDollar": 50.26,
       "stopPrice": 25.21515,
       "targetPrice": 27.0348,
-      "status": "open",
+      "status": "closed",
       "partialTaken": true,
       "relVol": 2.0211,
       "pctChangeAtScreen": 5.2429,
@@ -56,7 +56,12 @@
       "sharesPartial": 1,
       "sharesRemainder": 1,
       "remainderFloor": 26.5149,
-      "remainderTarget": 28.594500000000004
+      "remainderTarget": 28.594500000000004,
+      "exitTime": "2026-12-09T18:18:13.276652+00:00",
+      "exitPrice": 26.5149,
+      "exitReason": "floor",
+      "returnPct": 3.0004,
+      "dollarPnl": 1.56
     },
     "PATH_2026-12-04": {
       "symbol": "PATH",
@@ -1887,8 +1892,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T18:17:13.059257+00:00",
-    "lastCheckEt": "2026-12-09T13:17:13.058532-05:00",
+    "lastCheckAt": "2026-12-09T18:18:12.860909+00:00",
+    "lastCheckEt": "2026-12-09T13:18:12.860103-05:00",
     "status": "ok"
   }
 }
