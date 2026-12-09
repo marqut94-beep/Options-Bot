@@ -1283,5 +1283,13 @@
     "createdAt": "2026-12-09T18:18:13.276685+00:00",
     "symbol": "CHWY",
     "reason": "floor"
+  },
+  {
+    "id": "PLAB_2026-12-09_exit_close_all_2026-12-09T20:55:12.924523+00:00",
+    "tradeId": "PLAB_2026-12-09",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-09T20:55:12.924525+00:00",
+    "symbol": "PLAB",
+    "reason": "eod"
   }
 ]
