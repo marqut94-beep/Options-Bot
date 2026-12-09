@@ -3216,5 +3216,19 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 26.3421,
     "allocDollar": 5040.34
+  },
+  {
+    "id": "PLAB_2026-12-09_entry_2026-12-09T15:46:54.234909+00:00",
+    "tradeId": "PLAB_2026-12-09",
+    "action": "entry",
+    "createdAt": "2026-12-09T15:46:54.234913+00:00",
+    "symbol": "PLAB",
+    "direction": "short",
+    "optionSymbol": null,
+    "contracts": null,
+    "optionEntryPriceAtScreen": null,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 20.32,
+    "allocDollar": 5094.81
   }
 ]
