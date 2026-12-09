@@ -1,5 +1,29 @@
 {
   "trades": {
+    "PLAB_2026-12-09": {
+      "symbol": "PLAB",
+      "date": "2026-12-09",
+      "direction": "short",
+      "entryTime": "2026-12-09T15:45:00Z",
+      "entryPrice": 20.32,
+      "shares": 251,
+      "convictionScore": 0.0126,
+      "allocDollar": 5094.81,
+      "stopPrice": 20.9296,
+      "targetPrice": 19.5072,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.1517,
+      "pctChangeAtScreen": -5.6858,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": null,
+      "optionStrike": null,
+      "optionExpiration": null,
+      "optionEntryPrice": null,
+      "optionEntryTime": "2026-12-09T15:46:54.234883+00:00",
+      "optionContracts": null,
+      "optionPricedVia": null
+    },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
       "date": "2026-12-09",
@@ -23,10 +47,10 @@
       "optionEntryTime": "2026-12-09T14:57:54.223858+00:00",
       "optionContracts": 67,
       "optionPricedVia": "trade",
-      "lastPrice": 26.25,
-      "lastPriceAt": "2026-12-09T15:43:00Z",
-      "unrealizedDollar": -17.59,
-      "unrealizedPct": -0.3496
+      "lastPrice": 26.328,
+      "lastPriceAt": "2026-12-09T15:45:00Z",
+      "unrealizedDollar": -2.69,
+      "unrealizedPct": -0.0535
     },
     "OLLI_2026-12-08": {
       "symbol": "OLLI",
@@ -4545,8 +4569,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T15:44:50.536761+00:00",
-    "lastCheckEt": "2026-12-09T10:44:50.535034-05:00",
+    "lastCheckAt": "2026-12-09T15:46:50.574500+00:00",
+    "lastCheckEt": "2026-12-09T10:46:50.544674-05:00",
     "status": "ok"
   }
 }
