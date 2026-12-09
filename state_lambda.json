@@ -12,7 +12,7 @@
       "stopPrice": 20.9296,
       "targetPrice": 19.5072,
       "status": "open",
-      "partialTaken": false,
+      "partialTaken": true,
       "relVol": 2.1517,
       "pctChangeAtScreen": -5.6858,
       "dataSource": "alpaca-sip",
@@ -26,7 +26,16 @@
       "lastPrice": 19.585,
       "lastPriceAt": "2026-12-09T17:55:00Z",
       "unrealizedDollar": 184.48,
-      "unrealizedPct": 3.6171
+      "unrealizedPct": 3.6171,
+      "partialExitPrice": 19.5072,
+      "partialExitTime": "2026-12-09T17:56:00Z",
+      "partialDollarPnl": 20.32,
+      "sharesPartial": 25,
+      "sharesRemainder": 226,
+      "remainderFloor": 19.9136,
+      "remainderTarget": 17.8816,
+      "optionContractsPartial": null,
+      "optionContractsRemainder": null
     },
     "CHWY_2026-12-09": {
       "symbol": "CHWY",
@@ -51,10 +60,10 @@
       "optionEntryTime": "2026-12-09T14:57:54.223858+00:00",
       "optionContracts": 67,
       "optionPricedVia": "trade",
-      "lastPrice": 27.085,
-      "lastPriceAt": "2026-12-09T17:55:00Z",
-      "unrealizedDollar": 141.89,
-      "unrealizedPct": 2.8202
+      "lastPrice": 26.995,
+      "lastPriceAt": "2026-12-09T17:56:00Z",
+      "unrealizedDollar": 124.7,
+      "unrealizedPct": 2.4785
     },
     "OLLI_2026-12-08": {
       "symbol": "OLLI",
@@ -4573,8 +4582,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T17:56:50.638444+00:00",
-    "lastCheckEt": "2026-12-09T12:56:50.612502-05:00",
+    "lastCheckAt": "2026-12-09T17:57:50.375186+00:00",
+    "lastCheckEt": "2026-12-09T12:57:50.373401-05:00",
     "status": "ok"
   }
 }
