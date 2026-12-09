@@ -1237,5 +1237,15 @@
     "createdAt": "2026-12-04T20:55:13.331989+00:00",
     "symbol": "S",
     "reason": "eod"
+  },
+  {
+    "id": "CHWY_2026-12-09_entry_2026-12-09T15:21:15.898390+00:00",
+    "tradeId": "CHWY_2026-12-09",
+    "action": "entry",
+    "createdAt": "2026-12-09T15:21:15.898401+00:00",
+    "symbol": "CHWY",
+    "direction": "long",
+    "stockEntryPrice": 25.995,
+    "allocDollar": 50.26
   }
 ]
