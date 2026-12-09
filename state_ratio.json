@@ -18,7 +18,7 @@
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
       "lastPrice": 19.7,
-      "lastPriceAt": "2026-12-09T17:33:00Z",
+      "lastPriceAt": "2026-12-09T17:34:00Z",
       "unrealizedDollar": 2.06,
       "unrealizedPct": 3.3603
     },
@@ -39,10 +39,10 @@
       "pctChangeAtScreen": 5.2429,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 26.8382,
-      "lastPriceAt": "2026-12-09T17:33:00Z",
-      "unrealizedDollar": 1.88,
-      "unrealizedPct": 3.6222,
+      "lastPrice": 26.875,
+      "lastPriceAt": "2026-12-09T17:34:00Z",
+      "unrealizedDollar": 1.92,
+      "unrealizedPct": 3.693,
       "partialExitPrice": 27.0348,
       "partialExitTime": "2026-12-09T17:26:00Z",
       "partialDollarPnl": 1.04,
@@ -1880,8 +1880,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-09T17:34:12.934759+00:00",
-    "lastCheckEt": "2026-12-09T12:34:12.933996-05:00",
+    "lastCheckAt": "2026-12-09T17:35:12.816369+00:00",
+    "lastCheckEt": "2026-12-09T12:35:12.815566-05:00",
     "status": "ok"
   }
 }
