@@ -11,7 +11,7 @@
       "allocDollar": 5000.4,
       "stopPrice": 86.5097,
       "targetPrice": 80.6304,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0006,
       "pctChangeAtScreen": -4.5568,
@@ -26,7 +26,15 @@
       "lastPrice": 83.76,
       "lastPriceAt": "2026-12-10T20:53:00Z",
       "unrealizedDollar": 13.8,
-      "unrealizedPct": 0.2738
+      "unrealizedPct": 0.2738,
+      "optionExitPrice": 5.45,
+      "optionExitTime": "2026-12-10T20:56:50.726773+00:00",
+      "optionReturnPct": 4.8077,
+      "exitTime": "2026-12-10T20:56:50.726798+00:00",
+      "exitPrice": 83.39,
+      "exitReason": "eod",
+      "returnPct": 0.7144,
+      "dollarPnl": 36.0
     },
     "GPI_2026-12-10": {
       "symbol": "GPI",
@@ -39,7 +47,7 @@
       "allocDollar": 7105.54,
       "stopPrice": 242.48545000000001,
       "targetPrice": 259.98440000000005,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 5.3689,
       "pctChangeAtScreen": 4.4215,
@@ -54,7 +62,12 @@
       "lastPrice": 251.21,
       "lastPriceAt": "2026-12-10T20:53:00Z",
       "unrealizedDollar": 34.3,
-      "unrealizedPct": 0.49
+      "unrealizedPct": 0.49,
+      "exitTime": "2026-12-10T20:56:50.931885+00:00",
+      "exitPrice": 251,
+      "exitReason": "eod",
+      "returnPct": 0.406,
+      "dollarPnl": 28.42
     },
     "ADBE_2026-12-09": {
       "symbol": "ADBE",
@@ -4687,8 +4700,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-10T20:54:50.912556+00:00",
-    "lastCheckEt": "2026-12-10T15:54:50.911357-05:00",
+    "lastCheckAt": "2026-12-10T20:56:50.318009+00:00",
+    "lastCheckEt": "2026-12-10T15:56:50.316877-05:00",
     "status": "ok"
   }
 }
