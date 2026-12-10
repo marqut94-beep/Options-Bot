@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-10T19:39:02.814828+00:00",
       "optionContracts": 9,
       "optionPricedVia": "trade",
-      "lastPrice": 83.29,
-      "lastPriceAt": "2026-12-10T19:55:00Z",
-      "unrealizedDollar": 42.0,
-      "unrealizedPct": 0.8334
+      "lastPrice": 83.4,
+      "lastPriceAt": "2026-12-10T19:56:00Z",
+      "unrealizedDollar": 35.4,
+      "unrealizedPct": 0.7025
     },
     "GPI_2026-12-10": {
       "symbol": "GPI",
@@ -52,7 +52,7 @@
       "optionContracts": null,
       "optionPricedVia": null,
       "lastPrice": 251.16,
-      "lastPriceAt": "2026-12-10T19:55:00Z",
+      "lastPriceAt": "2026-12-10T19:56:00Z",
       "unrealizedDollar": 32.9,
       "unrealizedPct": 0.47
     },
@@ -4687,8 +4687,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-10T19:56:50.380291+00:00",
-    "lastCheckEt": "2026-12-10T14:56:50.342468-05:00",
+    "lastCheckAt": "2026-12-10T19:57:50.399434+00:00",
+    "lastCheckEt": "2026-12-10T14:57:50.369623-05:00",
     "status": "ok"
   }
 }
