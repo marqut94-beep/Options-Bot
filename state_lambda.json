@@ -24,7 +24,7 @@
       "optionContracts": 9,
       "optionPricedVia": "trade",
       "lastPrice": 83.76,
-      "lastPriceAt": "2026-12-10T20:51:00Z",
+      "lastPriceAt": "2026-12-10T20:53:00Z",
       "unrealizedDollar": 13.8,
       "unrealizedPct": 0.2738
     },
@@ -51,10 +51,10 @@
       "optionEntryTime": "2026-12-10T17:35:53.832772+00:00",
       "optionContracts": null,
       "optionPricedVia": null,
-      "lastPrice": 250.75,
-      "lastPriceAt": "2026-12-10T20:51:00Z",
-      "unrealizedDollar": 21.42,
-      "unrealizedPct": 0.306
+      "lastPrice": 251.21,
+      "lastPriceAt": "2026-12-10T20:53:00Z",
+      "unrealizedDollar": 34.3,
+      "unrealizedPct": 0.49
     },
     "ADBE_2026-12-09": {
       "symbol": "ADBE",
@@ -4687,8 +4687,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-10T20:52:50.391979+00:00",
-    "lastCheckEt": "2026-12-10T15:52:50.362141-05:00",
+    "lastCheckAt": "2026-12-10T20:54:47.133281+00:00",
+    "lastCheckEt": "2026-12-10T15:54:47.131621-05:00",
     "status": "ok"
   }
 }
