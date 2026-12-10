@@ -3303,5 +3303,27 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 83.99,
     "allocDollar": 5000.4
+  },
+  {
+    "id": "RH_2026-12-10_exit_close_all_2026-12-10T20:56:50.726808+00:00",
+    "tradeId": "RH_2026-12-10",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-10T20:56:50.726810+00:00",
+    "symbol": "RH",
+    "optionSymbol": "RH261211P00084000",
+    "contracts": 9,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "GPI_2026-12-10_exit_close_all_2026-12-10T20:56:50.931924+00:00",
+    "tradeId": "GPI_2026-12-10",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-10T20:56:50.931927+00:00",
+    "symbol": "GPI",
+    "optionSymbol": null,
+    "contracts": null,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
