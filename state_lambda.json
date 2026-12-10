@@ -1,5 +1,29 @@
 {
   "trades": {
+    "RH_2026-12-10": {
+      "symbol": "RH",
+      "date": "2026-12-10",
+      "direction": "short",
+      "entryTime": "2026-12-10T19:38:00Z",
+      "entryPrice": 83.99,
+      "shares": 60,
+      "convictionScore": 0.0001,
+      "allocDollar": 5000.4,
+      "stopPrice": 86.5097,
+      "targetPrice": 80.6304,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0006,
+      "pctChangeAtScreen": -4.5568,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "RH261211P00084000",
+      "optionStrike": "84",
+      "optionExpiration": "2026-12-11",
+      "optionEntryPrice": 5.2,
+      "optionEntryTime": "2026-12-10T19:39:02.814828+00:00",
+      "optionContracts": 9,
+      "optionPricedVia": "trade"
+    },
     "GPI_2026-12-10": {
       "symbol": "GPI",
       "date": "2026-12-10",
@@ -4659,8 +4683,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-10T19:38:04.051074+00:00",
-    "lastCheckEt": "2026-12-10T14:38:04.049337-05:00",
+    "lastCheckAt": "2026-12-10T19:38:58.969531+00:00",
+    "lastCheckEt": "2026-12-10T14:38:58.931626-05:00",
     "status": "ok"
   }
 }
