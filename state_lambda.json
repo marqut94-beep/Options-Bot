@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-10T19:39:02.814828+00:00",
       "optionContracts": 9,
       "optionPricedVia": "trade",
-      "lastPrice": 83.28,
-      "lastPriceAt": "2026-12-10T20:19:00Z",
-      "unrealizedDollar": 42.6,
-      "unrealizedPct": 0.8453
+      "lastPrice": 83.315,
+      "lastPriceAt": "2026-12-10T20:20:00Z",
+      "unrealizedDollar": 40.5,
+      "unrealizedPct": 0.8037
     },
     "GPI_2026-12-10": {
       "symbol": "GPI",
@@ -51,10 +51,10 @@
       "optionEntryTime": "2026-12-10T17:35:53.832772+00:00",
       "optionContracts": null,
       "optionPricedVia": null,
-      "lastPrice": 249.725,
-      "lastPriceAt": "2026-12-10T20:19:00Z",
-      "unrealizedDollar": -7.28,
-      "unrealizedPct": -0.104
+      "lastPrice": 250.2,
+      "lastPriceAt": "2026-12-10T20:20:00Z",
+      "unrealizedDollar": 6.02,
+      "unrealizedPct": 0.086
     },
     "ADBE_2026-12-09": {
       "symbol": "ADBE",
@@ -4687,8 +4687,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-10T20:20:50.427536+00:00",
-    "lastCheckEt": "2026-12-10T15:20:50.425751-05:00",
+    "lastCheckAt": "2026-12-10T20:21:50.329321+00:00",
+    "lastCheckEt": "2026-12-10T15:21:50.327598-05:00",
     "status": "ok"
   }
 }
