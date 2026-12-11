@@ -3404,5 +3404,38 @@
     "contracts": 45,
     "needsRobinhoodPricing": false,
     "reason": "target"
+  },
+  {
+    "id": "HBAN_2026-12-11_exit_close_all_2026-12-11T20:55:50.762413+00:00",
+    "tradeId": "HBAN_2026-12-11",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-11T20:55:50.762417+00:00",
+    "symbol": "HBAN",
+    "optionSymbol": "HBAN261218P00013000",
+    "contracts": 92,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "PR_2026-12-11_exit_close_all_2026-12-11T20:55:51.156445+00:00",
+    "tradeId": "PR_2026-12-11",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-11T20:55:51.156448+00:00",
+    "symbol": "PR",
+    "optionSymbol": "PR261218P00020000",
+    "contracts": 507,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "PFG_2026-12-11_exit_close_all_2026-12-11T20:55:51.595149+00:00",
+    "tradeId": "PFG_2026-12-11",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-11T20:55:51.595153+00:00",
+    "symbol": "PFG",
+    "optionSymbol": "PFG261218P00090000",
+    "contracts": 11,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
