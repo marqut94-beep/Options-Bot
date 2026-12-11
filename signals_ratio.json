@@ -1309,5 +1309,15 @@
     "createdAt": "2026-12-11T20:18:13.069440+00:00",
     "symbol": "RH",
     "reason": "target"
+  },
+  {
+    "id": "HBAN_2026-12-11_entry_2026-12-11T20:24:16.031260+00:00",
+    "tradeId": "HBAN_2026-12-11",
+    "action": "entry",
+    "createdAt": "2026-12-11T20:24:16.031273+00:00",
+    "symbol": "HBAN",
+    "direction": "short",
+    "stockEntryPrice": 12.65,
+    "allocDollar": 86.38
   }
 ]
