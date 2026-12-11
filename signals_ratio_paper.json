@@ -1165,5 +1165,15 @@
     "createdAt": "2026-12-09T18:18:50.375499+00:00",
     "symbol": "CHWY",
     "reason": "floor"
+  },
+  {
+    "id": "RH_2026-12-11_entry_2026-12-11T17:23:53.034299+00:00",
+    "tradeId": "RH_2026-12-11",
+    "action": "entry",
+    "createdAt": "2026-12-11T17:23:53.034312+00:00",
+    "symbol": "RH",
+    "direction": "short",
+    "stockEntryPrice": 67.65,
+    "allocDollar": 68.12
   }
 ]
