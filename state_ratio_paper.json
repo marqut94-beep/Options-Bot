@@ -17,10 +17,10 @@
       "pctChangeAtScreen": -12.3988,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 66,
-      "lastPriceAt": "2026-12-11T20:00:00Z",
-      "unrealizedDollar": 1.65,
-      "unrealizedPct": 2.439
+      "lastPrice": 66.077,
+      "lastPriceAt": "2026-12-11T20:01:00Z",
+      "unrealizedDollar": 1.57,
+      "unrealizedPct": 2.3252
     },
     "PLAB_2026-12-09": {
       "symbol": "PLAB",
@@ -1915,8 +1915,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-11T20:01:50.007923+00:00",
-    "lastCheckEt": "2026-12-11T15:01:50.007158-05:00",
+    "lastCheckAt": "2026-12-11T20:02:49.865185+00:00",
+    "lastCheckEt": "2026-12-11T15:02:49.864357-05:00",
     "status": "ok"
   }
 }
