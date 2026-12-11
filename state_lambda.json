@@ -12,7 +12,7 @@
       "stopPrice": 74.4175,
       "targetPrice": 69.36,
       "status": "open",
-      "partialTaken": false,
+      "partialTaken": true,
       "relVol": 2.0313,
       "pctChangeAtScreen": -6.4422,
       "dataSource": "alpaca-sip",
@@ -26,7 +26,16 @@
       "lastPrice": 69.7,
       "lastPriceAt": "2026-12-11T16:52:00Z",
       "unrealizedDollar": 175.95,
-      "unrealizedPct": 3.5294
+      "unrealizedPct": 3.5294,
+      "partialExitPrice": 69.36,
+      "partialExitTime": "2026-12-11T16:53:00Z",
+      "partialDollarPnl": 20.23,
+      "sharesPartial": 7,
+      "sharesRemainder": 62,
+      "remainderFloor": 70.80499999999999,
+      "remainderTarget": 63.58,
+      "optionContractsPartial": 5,
+      "optionContractsRemainder": 45
     },
     "RH_2026-12-10": {
       "symbol": "RH",
@@ -4728,8 +4737,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-11T16:53:58.803014+00:00",
-    "lastCheckEt": "2026-12-11T11:53:58.769210-05:00",
+    "lastCheckAt": "2026-12-11T16:54:52.933747+00:00",
+    "lastCheckEt": "2026-12-11T11:54:52.932003-05:00",
     "status": "ok"
   }
 }
