@@ -1,5 +1,29 @@
 {
   "trades": {
+    "HBAN_2026-12-11": {
+      "symbol": "HBAN",
+      "date": "2026-12-11",
+      "direction": "short",
+      "entryTime": "2026-12-11T20:23:00Z",
+      "entryPrice": 12.65,
+      "shares": 780,
+      "convictionScore": 0.9158,
+      "allocDollar": 9867.89,
+      "stopPrice": 13.0295,
+      "targetPrice": 12.144,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 12.9893,
+      "pctChangeAtScreen": -3.0651,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "HBAN261218P00013000",
+      "optionStrike": "13",
+      "optionExpiration": "2026-12-18",
+      "optionEntryPrice": 1.07,
+      "optionEntryTime": "2026-12-11T20:24:54.511030+00:00",
+      "optionContracts": 92,
+      "optionPricedVia": "trade"
+    },
     "PR_2026-12-11": {
       "symbol": "PR",
       "date": "2026-12-11",
@@ -23,10 +47,10 @@
       "optionEntryTime": "2026-12-11T20:22:54.218368+00:00",
       "optionContracts": 507,
       "optionPricedVia": "trade",
-      "lastPrice": 19.5452,
-      "lastPriceAt": "2026-12-11T20:22:00Z",
-      "unrealizedDollar": -0.05,
-      "unrealizedPct": -0.001
+      "lastPrice": 19.525,
+      "lastPriceAt": "2026-12-11T20:23:00Z",
+      "unrealizedDollar": 5.2,
+      "unrealizedPct": 0.1023
     },
     "PFG_2026-12-11": {
       "symbol": "PFG",
@@ -51,10 +75,10 @@
       "optionEntryTime": "2026-12-11T17:22:55.183401+00:00",
       "optionContracts": 11,
       "optionPricedVia": "trade",
-      "lastPrice": 89.95,
-      "lastPriceAt": "2026-12-11T20:22:00Z",
-      "unrealizedDollar": 72.05,
-      "unrealizedPct": 1.4355
+      "lastPrice": 90.02,
+      "lastPriceAt": "2026-12-11T20:23:00Z",
+      "unrealizedDollar": 68.2,
+      "unrealizedPct": 1.3588
     },
     "RH_2026-12-11": {
       "symbol": "RH",
@@ -79,10 +103,10 @@
       "optionEntryTime": "2026-12-11T15:56:59.070923+00:00",
       "optionContracts": 50,
       "optionPricedVia": "trade",
-      "lastPrice": 64.47,
-      "lastPriceAt": "2026-12-11T20:22:00Z",
-      "unrealizedDollar": 502.59,
-      "unrealizedPct": 10.0815,
+      "lastPrice": 64.4,
+      "lastPriceAt": "2026-12-11T20:23:00Z",
+      "unrealizedDollar": 506.93,
+      "unrealizedPct": 10.1686,
       "partialExitPrice": 69.36,
       "partialExitTime": "2026-12-11T16:53:00Z",
       "partialDollarPnl": 20.23,
@@ -4793,8 +4817,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-11T20:23:50.265770+00:00",
-    "lastCheckEt": "2026-12-11T15:23:50.264054-05:00",
+    "lastCheckAt": "2026-12-11T20:24:50.294107+00:00",
+    "lastCheckEt": "2026-12-11T15:24:50.292366-05:00",
     "status": "ok"
   }
 }
