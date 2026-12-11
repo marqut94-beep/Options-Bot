@@ -3393,5 +3393,16 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 12.65,
     "allocDollar": 9867.89
+  },
+  {
+    "id": "RH_2026-12-11_exit_close_all_2026-12-11T20:51:51.360181+00:00",
+    "tradeId": "RH_2026-12-11",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-11T20:51:51.360185+00:00",
+    "symbol": "RH",
+    "optionSymbol": "RH261211P00072000",
+    "contracts": 45,
+    "needsRobinhoodPricing": false,
+    "reason": "target"
   }
 ]
