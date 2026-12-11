@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-11T20:24:54.511030+00:00",
       "optionContracts": 92,
       "optionPricedVia": "trade",
-      "lastPrice": 12.71,
-      "lastPriceAt": "2026-12-11T20:48:00Z",
-      "unrealizedDollar": -46.8,
-      "unrealizedPct": -0.4743
+      "lastPrice": 12.695,
+      "lastPriceAt": "2026-12-11T20:49:00Z",
+      "unrealizedDollar": -35.1,
+      "unrealizedPct": -0.3557
     },
     "PR_2026-12-11": {
       "symbol": "PR",
@@ -52,7 +52,7 @@
       "optionContracts": 507,
       "optionPricedVia": "trade",
       "lastPrice": 19.465,
-      "lastPriceAt": "2026-12-11T20:48:00Z",
+      "lastPriceAt": "2026-12-11T20:49:00Z",
       "unrealizedDollar": 20.8,
       "unrealizedPct": 0.4093
     },
@@ -79,10 +79,10 @@
       "optionEntryTime": "2026-12-11T17:22:55.183401+00:00",
       "optionContracts": 11,
       "optionPricedVia": "trade",
-      "lastPrice": 89.825,
-      "lastPriceAt": "2026-12-11T20:48:00Z",
-      "unrealizedDollar": 78.93,
-      "unrealizedPct": 1.5724
+      "lastPrice": 89.695,
+      "lastPriceAt": "2026-12-11T20:49:00Z",
+      "unrealizedDollar": 86.08,
+      "unrealizedPct": 1.7149
     },
     "RH_2026-12-11": {
       "symbol": "RH",
@@ -107,10 +107,10 @@
       "optionEntryTime": "2026-12-11T15:56:59.070923+00:00",
       "optionContracts": 50,
       "optionPricedVia": "trade",
-      "lastPrice": 64.33,
-      "lastPriceAt": "2026-12-11T20:48:00Z",
-      "unrealizedDollar": 511.27,
-      "unrealizedPct": 10.2557,
+      "lastPrice": 64.2013,
+      "lastPriceAt": "2026-12-11T20:49:00Z",
+      "unrealizedDollar": 519.25,
+      "unrealizedPct": 10.4157,
       "partialExitPrice": 69.36,
       "partialExitTime": "2026-12-11T16:53:00Z",
       "partialDollarPnl": 20.23,
@@ -4821,8 +4821,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-11T20:49:50.436297+00:00",
-    "lastCheckEt": "2026-12-11T15:49:50.434157-05:00",
+    "lastCheckAt": "2026-12-11T20:50:50.457312+00:00",
+    "lastCheckEt": "2026-12-11T15:50:50.455524-05:00",
     "status": "ok"
   }
 }
