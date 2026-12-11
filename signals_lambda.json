@@ -3325,5 +3325,19 @@
     "contracts": null,
     "needsRobinhoodPricing": false,
     "reason": "eod"
+  },
+  {
+    "id": "RH_2026-12-11_entry_2026-12-11T15:56:53.795153+00:00",
+    "tradeId": "RH_2026-12-11",
+    "action": "entry",
+    "createdAt": "2026-12-11T15:56:53.795156+00:00",
+    "symbol": "RH",
+    "direction": "short",
+    "optionSymbol": "RH261211P00072000",
+    "contracts": 50,
+    "optionEntryPriceAtScreen": 1,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 72.25,
+    "allocDollar": 5019.58
   }
 ]
