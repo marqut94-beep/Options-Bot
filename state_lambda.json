@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-11T20:24:54.511030+00:00",
       "optionContracts": 92,
       "optionPricedVia": "trade",
-      "lastPrice": 12.6503,
-      "lastPriceAt": "2026-12-11T20:34:00Z",
-      "unrealizedDollar": -0.23,
-      "unrealizedPct": -0.0024
+      "lastPrice": 12.655,
+      "lastPriceAt": "2026-12-11T20:35:00Z",
+      "unrealizedDollar": -3.9,
+      "unrealizedPct": -0.0395
     },
     "PR_2026-12-11": {
       "symbol": "PR",
@@ -51,10 +51,10 @@
       "optionEntryTime": "2026-12-11T20:22:54.218368+00:00",
       "optionContracts": 507,
       "optionPricedVia": "trade",
-      "lastPrice": 19.555,
-      "lastPriceAt": "2026-12-11T20:34:00Z",
-      "unrealizedDollar": -2.6,
-      "unrealizedPct": -0.0512
+      "lastPrice": 19.535,
+      "lastPriceAt": "2026-12-11T20:35:00Z",
+      "unrealizedDollar": 2.6,
+      "unrealizedPct": 0.0512
     },
     "PFG_2026-12-11": {
       "symbol": "PFG",
@@ -79,10 +79,10 @@
       "optionEntryTime": "2026-12-11T17:22:55.183401+00:00",
       "optionContracts": 11,
       "optionPricedVia": "trade",
-      "lastPrice": 89.72,
-      "lastPriceAt": "2026-12-11T20:34:00Z",
-      "unrealizedDollar": 84.7,
-      "unrealizedPct": 1.6875
+      "lastPrice": 89.73,
+      "lastPriceAt": "2026-12-11T20:35:00Z",
+      "unrealizedDollar": 84.15,
+      "unrealizedPct": 1.6765
     },
     "RH_2026-12-11": {
       "symbol": "RH",
@@ -107,10 +107,10 @@
       "optionEntryTime": "2026-12-11T15:56:59.070923+00:00",
       "optionContracts": 50,
       "optionPricedVia": "trade",
-      "lastPrice": 64.23,
-      "lastPriceAt": "2026-12-11T20:34:00Z",
-      "unrealizedDollar": 517.47,
-      "unrealizedPct": 10.38,
+      "lastPrice": 64.2981,
+      "lastPriceAt": "2026-12-11T20:35:00Z",
+      "unrealizedDollar": 513.25,
+      "unrealizedPct": 10.2953,
       "partialExitPrice": 69.36,
       "partialExitTime": "2026-12-11T16:53:00Z",
       "partialDollarPnl": 20.23,
@@ -4821,8 +4821,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-11T20:35:50.351805+00:00",
-    "lastCheckEt": "2026-12-11T15:35:50.349988-05:00",
+    "lastCheckAt": "2026-12-11T20:36:50.314417+00:00",
+    "lastCheckEt": "2026-12-11T15:36:50.312631-05:00",
     "status": "ok"
   }
 }
