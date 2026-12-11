@@ -1291,5 +1291,15 @@
     "createdAt": "2026-12-09T20:55:12.924525+00:00",
     "symbol": "PLAB",
     "reason": "eod"
+  },
+  {
+    "id": "RH_2026-12-11_entry_2026-12-11T17:23:16.142956+00:00",
+    "tradeId": "RH_2026-12-11",
+    "action": "entry",
+    "createdAt": "2026-12-11T17:23:16.142968+00:00",
+    "symbol": "RH",
+    "direction": "short",
+    "stockEntryPrice": 67.65,
+    "allocDollar": 68.12
   }
 ]
