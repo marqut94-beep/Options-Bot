@@ -3379,5 +3379,19 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 19.545,
     "allocDollar": 5075.44
+  },
+  {
+    "id": "HBAN_2026-12-11_entry_2026-12-11T20:24:54.511054+00:00",
+    "tradeId": "HBAN_2026-12-11",
+    "action": "entry",
+    "createdAt": "2026-12-11T20:24:54.511058+00:00",
+    "symbol": "HBAN",
+    "direction": "short",
+    "optionSymbol": "HBAN261218P00013000",
+    "contracts": 92,
+    "optionEntryPriceAtScreen": 1.07,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 12.65,
+    "allocDollar": 9867.89
   }
 ]
