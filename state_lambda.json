@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-11T20:24:54.511030+00:00",
       "optionContracts": 92,
       "optionPricedVia": "trade",
-      "lastPrice": 12.695,
-      "lastPriceAt": "2026-12-11T20:46:00Z",
-      "unrealizedDollar": -35.1,
-      "unrealizedPct": -0.3557
+      "lastPrice": 12.685,
+      "lastPriceAt": "2026-12-11T20:47:00Z",
+      "unrealizedDollar": -27.3,
+      "unrealizedPct": -0.2767
     },
     "PR_2026-12-11": {
       "symbol": "PR",
@@ -51,10 +51,10 @@
       "optionEntryTime": "2026-12-11T20:22:54.218368+00:00",
       "optionContracts": 507,
       "optionPricedVia": "trade",
-      "lastPrice": 19.505,
-      "lastPriceAt": "2026-12-11T20:46:00Z",
-      "unrealizedDollar": 10.4,
-      "unrealizedPct": 0.2047
+      "lastPrice": 19.485,
+      "lastPriceAt": "2026-12-11T20:47:00Z",
+      "unrealizedDollar": 15.6,
+      "unrealizedPct": 0.307
     },
     "PFG_2026-12-11": {
       "symbol": "PFG",
@@ -80,7 +80,7 @@
       "optionContracts": 11,
       "optionPricedVia": "trade",
       "lastPrice": 89.78,
-      "lastPriceAt": "2026-12-11T20:46:00Z",
+      "lastPriceAt": "2026-12-11T20:47:00Z",
       "unrealizedDollar": 81.4,
       "unrealizedPct": 1.6217
     },
@@ -107,10 +107,10 @@
       "optionEntryTime": "2026-12-11T15:56:59.070923+00:00",
       "optionContracts": 50,
       "optionPricedVia": "trade",
-      "lastPrice": 64.16,
-      "lastPriceAt": "2026-12-11T20:46:00Z",
-      "unrealizedDollar": 521.81,
-      "unrealizedPct": 10.4671,
+      "lastPrice": 64.11,
+      "lastPriceAt": "2026-12-11T20:47:00Z",
+      "unrealizedDollar": 524.91,
+      "unrealizedPct": 10.5293,
       "partialExitPrice": 69.36,
       "partialExitTime": "2026-12-11T16:53:00Z",
       "partialDollarPnl": 20.23,
@@ -4821,8 +4821,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-11T20:47:50.316800+00:00",
-    "lastCheckEt": "2026-12-11T15:47:50.315060-05:00",
+    "lastCheckAt": "2026-12-11T20:48:50.357485+00:00",
+    "lastCheckEt": "2026-12-11T15:48:50.355748-05:00",
     "status": "ok"
   }
 }
