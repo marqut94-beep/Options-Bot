@@ -3365,5 +3365,19 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 91.26,
     "allocDollar": 5037.09
+  },
+  {
+    "id": "PR_2026-12-11_entry_2026-12-11T20:22:54.218390+00:00",
+    "tradeId": "PR_2026-12-11",
+    "action": "entry",
+    "createdAt": "2026-12-11T20:22:54.218394+00:00",
+    "symbol": "PR",
+    "direction": "short",
+    "optionSymbol": "PR261218P00020000",
+    "contracts": 507,
+    "optionEntryPriceAtScreen": 0.1,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 19.545,
+    "allocDollar": 5075.44
   }
 ]
