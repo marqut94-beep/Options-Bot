@@ -1319,5 +1319,13 @@
     "direction": "short",
     "stockEntryPrice": 12.65,
     "allocDollar": 86.38
+  },
+  {
+    "id": "HBAN_2026-12-11_exit_close_all_2026-12-11T20:55:13.045266+00:00",
+    "tradeId": "HBAN_2026-12-11",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-11T20:55:13.045270+00:00",
+    "symbol": "HBAN",
+    "reason": "eod"
   }
 ]
