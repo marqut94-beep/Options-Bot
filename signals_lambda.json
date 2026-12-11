@@ -3339,5 +3339,17 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 72.25,
     "allocDollar": 5019.58
+  },
+  {
+    "id": "RH_2026-12-11_exit_close_partial_2026-12-11T16:54:53.159318+00:00",
+    "tradeId": "RH_2026-12-11",
+    "action": "exit_close_partial",
+    "createdAt": "2026-12-11T16:54:53.159335+00:00",
+    "symbol": "RH",
+    "optionSymbol": "RH261211P00072000",
+    "contracts": 5,
+    "needsRobinhoodPricing": false,
+    "partialExitPct": 0.1,
+    "reason": "target"
   }
 ]
