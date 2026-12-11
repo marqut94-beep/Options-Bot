@@ -3351,5 +3351,19 @@
     "needsRobinhoodPricing": false,
     "partialExitPct": 0.1,
     "reason": "target"
+  },
+  {
+    "id": "PFG_2026-12-11_entry_2026-12-11T17:22:55.183425+00:00",
+    "tradeId": "PFG_2026-12-11",
+    "action": "entry",
+    "createdAt": "2026-12-11T17:22:55.183428+00:00",
+    "symbol": "PFG",
+    "direction": "short",
+    "optionSymbol": "PFG261218P00090000",
+    "contracts": 11,
+    "optionEntryPriceAtScreen": 4.5,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 91.26,
+    "allocDollar": 5037.09
   }
 ]
