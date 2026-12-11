@@ -1,5 +1,23 @@
 {
   "trades": {
+    "HBAN_2026-12-11": {
+      "symbol": "HBAN",
+      "date": "2026-12-11",
+      "direction": "short",
+      "entryTime": "2026-12-11T20:23:00Z",
+      "entryPrice": 12.65,
+      "shares": 7,
+      "convictionScore": 0.485,
+      "allocDollar": 86.38,
+      "stopPrice": 13.0295,
+      "targetPrice": 12.144,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 4.9101,
+      "pctChangeAtScreen": -3.0651,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "RH_2026-12-11": {
       "symbol": "RH",
       "date": "2026-12-11",
@@ -1924,8 +1942,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-11T20:23:12.833794+00:00",
-    "lastCheckEt": "2026-12-11T15:23:12.833019-05:00",
+    "lastCheckAt": "2026-12-11T20:24:12.848378+00:00",
+    "lastCheckEt": "2026-12-11T15:24:12.847493-05:00",
     "status": "ok"
   }
 }
