@@ -11,7 +11,7 @@
       "allocDollar": 86.38,
       "stopPrice": 13.0295,
       "targetPrice": 12.144,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 4.9101,
       "pctChangeAtScreen": -3.0651,
@@ -20,7 +20,12 @@
       "lastPrice": 12.66,
       "lastPriceAt": "2026-12-11T20:53:00Z",
       "unrealizedDollar": -0.07,
-      "unrealizedPct": -0.0791
+      "unrealizedPct": -0.0791,
+      "exitTime": "2026-12-11T20:55:13.045235+00:00",
+      "exitPrice": 12.635,
+      "exitReason": "eod",
+      "returnPct": 0.1186,
+      "dollarPnl": 0.11
     },
     "RH_2026-12-11": {
       "symbol": "RH",
@@ -1946,8 +1951,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-11T20:54:12.920302+00:00",
-    "lastCheckEt": "2026-12-11T15:54:12.919478-05:00",
+    "lastCheckAt": "2026-12-11T20:55:12.859627+00:00",
+    "lastCheckEt": "2026-12-11T15:55:12.850732-05:00",
     "status": "ok"
   }
 }
