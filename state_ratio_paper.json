@@ -1,5 +1,23 @@
 {
   "trades": {
+    "RH_2026-12-11": {
+      "symbol": "RH",
+      "date": "2026-12-11",
+      "direction": "short",
+      "entryTime": "2026-12-11T17:22:00Z",
+      "entryPrice": 67.65,
+      "shares": 1,
+      "convictionScore": 0.2416,
+      "allocDollar": 68.12,
+      "stopPrice": 69.6795,
+      "targetPrice": 64.944,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 3.4495,
+      "pctChangeAtScreen": -12.3988,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "PLAB_2026-12-09": {
       "symbol": "PLAB",
       "date": "2026-12-09",
@@ -1893,8 +1911,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-11T17:22:49.992919+00:00",
-    "lastCheckEt": "2026-12-11T12:22:49.971987-05:00",
+    "lastCheckAt": "2026-12-11T17:23:49.907395+00:00",
+    "lastCheckEt": "2026-12-11T12:23:49.906606-05:00",
     "status": "ok"
   }
 }
