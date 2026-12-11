@@ -1301,5 +1301,13 @@
     "direction": "short",
     "stockEntryPrice": 67.65,
     "allocDollar": 68.12
+  },
+  {
+    "id": "RH_2026-12-11_exit_close_all_2026-12-11T20:18:13.069437+00:00",
+    "tradeId": "RH_2026-12-11",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-11T20:18:13.069440+00:00",
+    "symbol": "RH",
+    "reason": "target"
   }
 ]
