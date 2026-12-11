@@ -1,5 +1,29 @@
 {
   "trades": {
+    "PFG_2026-12-11": {
+      "symbol": "PFG",
+      "date": "2026-12-11",
+      "direction": "short",
+      "entryTime": "2026-12-11T17:21:00Z",
+      "entryPrice": 91.26,
+      "shares": 55,
+      "convictionScore": 0.0049,
+      "allocDollar": 5037.09,
+      "stopPrice": 93.99780000000001,
+      "targetPrice": 87.6096,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0593,
+      "pctChangeAtScreen": -3.9672,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "PFG261218P00090000",
+      "optionStrike": "90",
+      "optionExpiration": "2026-12-18",
+      "optionEntryPrice": 4.5,
+      "optionEntryTime": "2026-12-11T17:22:53.961675+00:00",
+      "optionContracts": 11,
+      "optionPricedVia": "trade"
+    },
     "RH_2026-12-11": {
       "symbol": "RH",
       "date": "2026-12-11",
@@ -23,10 +47,10 @@
       "optionEntryTime": "2026-12-11T15:56:59.070923+00:00",
       "optionContracts": 50,
       "optionPricedVia": "trade",
-      "lastPrice": 68.03,
-      "lastPriceAt": "2026-12-11T17:20:00Z",
-      "unrealizedDollar": 281.87,
-      "unrealizedPct": 5.6541,
+      "lastPrice": 67.79,
+      "lastPriceAt": "2026-12-11T17:21:00Z",
+      "unrealizedDollar": 296.75,
+      "unrealizedPct": 5.9526,
       "partialExitPrice": 69.36,
       "partialExitTime": "2026-12-11T16:53:00Z",
       "partialDollarPnl": 20.23,
@@ -4737,8 +4761,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-11T17:21:00.972516+00:00",
-    "lastCheckEt": "2026-12-11T12:21:00.970691-05:00",
+    "lastCheckAt": "2026-12-11T17:22:50.171310+00:00",
+    "lastCheckEt": "2026-12-11T12:22:50.137384-05:00",
     "status": "ok"
   }
 }
