@@ -3451,5 +3451,16 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 108.925,
     "allocDollar": 5002.93
+  },
+  {
+    "id": "ORCL_2026-12-15_exit_close_all_2026-12-15T20:55:50.678078+00:00",
+    "tradeId": "ORCL_2026-12-15",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-15T20:55:50.678082+00:00",
+    "symbol": "ORCL",
+    "optionSymbol": "ORCL261218C00109000",
+    "contracts": 14,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
