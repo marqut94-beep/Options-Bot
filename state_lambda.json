@@ -11,7 +11,7 @@
       "allocDollar": 5002.93,
       "stopPrice": 105.65724999999999,
       "targetPrice": 113.282,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0047,
       "pctChangeAtScreen": 5.7216,
@@ -26,7 +26,15 @@
       "lastPrice": 109.39,
       "lastPriceAt": "2026-12-15T20:53:00Z",
       "unrealizedDollar": 21.39,
-      "unrealizedPct": 0.4269
+      "unrealizedPct": 0.4269,
+      "optionExitPrice": 3.45,
+      "optionExitTime": "2026-12-15T20:55:50.678030+00:00",
+      "optionReturnPct": 1.4706,
+      "exitTime": "2026-12-15T20:55:50.678062+00:00",
+      "exitPrice": 109.47,
+      "exitReason": "eod",
+      "returnPct": 0.5003,
+      "dollarPnl": 25.07
     },
     "HBAN_2026-12-11": {
       "symbol": "HBAN",
@@ -4881,8 +4889,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-15T20:54:50.297300+00:00",
-    "lastCheckEt": "2026-12-15T15:54:50.255347-05:00",
+    "lastCheckAt": "2026-12-15T20:55:50.277855+00:00",
+    "lastCheckEt": "2026-12-15T15:55:50.235863-05:00",
     "status": "ok"
   }
 }
