@@ -1,5 +1,29 @@
 {
   "trades": {
+    "ORCL_2026-12-15": {
+      "symbol": "ORCL",
+      "date": "2026-12-15",
+      "direction": "long",
+      "entryTime": "2026-12-15T20:14:00Z",
+      "entryPrice": 108.925,
+      "shares": 46,
+      "convictionScore": 0.0004,
+      "allocDollar": 5002.93,
+      "stopPrice": 105.65724999999999,
+      "targetPrice": 113.282,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0047,
+      "pctChangeAtScreen": 5.7216,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "ORCL261218C00109000",
+      "optionStrike": "109",
+      "optionExpiration": "2026-12-18",
+      "optionEntryPrice": 3.4,
+      "optionEntryTime": "2026-12-15T20:15:54.155516+00:00",
+      "optionContracts": 14,
+      "optionPricedVia": "trade"
+    },
     "HBAN_2026-12-11": {
       "symbol": "HBAN",
       "date": "2026-12-11",
@@ -4853,8 +4877,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-15T20:14:57.729506+00:00",
-    "lastCheckEt": "2026-12-15T15:14:57.691514-05:00",
+    "lastCheckAt": "2026-12-15T20:15:50.531803+00:00",
+    "lastCheckEt": "2026-12-15T15:15:50.529967-05:00",
     "status": "ok"
   }
 }
