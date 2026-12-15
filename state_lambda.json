@@ -22,7 +22,11 @@
       "optionEntryPrice": 3.4,
       "optionEntryTime": "2026-12-15T20:15:54.155516+00:00",
       "optionContracts": 14,
-      "optionPricedVia": "trade"
+      "optionPricedVia": "trade",
+      "lastPrice": 108.5,
+      "lastPriceAt": "2026-12-15T20:16:00Z",
+      "unrealizedDollar": -19.55,
+      "unrealizedPct": -0.3902
     },
     "HBAN_2026-12-11": {
       "symbol": "HBAN",
@@ -4877,8 +4881,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-15T20:15:50.531803+00:00",
-    "lastCheckEt": "2026-12-15T15:15:50.529967-05:00",
+    "lastCheckAt": "2026-12-15T20:17:50.572070+00:00",
+    "lastCheckEt": "2026-12-15T15:17:50.570277-05:00",
     "status": "ok"
   }
 }
