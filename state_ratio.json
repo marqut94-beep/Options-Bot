@@ -17,10 +17,10 @@
       "pctChangeAtScreen": -4.0413,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 44.6,
-      "lastPriceAt": "2026-12-16T20:51:00Z",
-      "unrealizedDollar": 0.04,
-      "unrealizedPct": 0.0896
+      "lastPrice": 44.625,
+      "lastPriceAt": "2026-12-16T20:52:00Z",
+      "unrealizedDollar": 0.02,
+      "unrealizedPct": 0.0336
     },
     "ALKS_2026-12-16": {
       "symbol": "ALKS",
@@ -39,10 +39,10 @@
       "pctChangeAtScreen": 8.4742,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 68.04,
-      "lastPriceAt": "2026-12-16T20:51:00Z",
-      "unrealizedDollar": 1.61,
-      "unrealizedPct": 2.4159
+      "lastPrice": 68.115,
+      "lastPriceAt": "2026-12-16T20:52:00Z",
+      "unrealizedDollar": 1.68,
+      "unrealizedPct": 2.5288
     },
     "HBAN_2026-12-11": {
       "symbol": "HBAN",
@@ -1995,8 +1995,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T20:52:12.728961+00:00",
-    "lastCheckEt": "2026-12-16T15:52:12.720115-05:00",
+    "lastCheckAt": "2026-12-16T20:53:12.787643+00:00",
+    "lastCheckEt": "2026-12-16T15:53:12.770847-05:00",
     "status": "ok"
   }
 }
