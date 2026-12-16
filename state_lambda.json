@@ -1,5 +1,29 @@
 {
   "trades": {
+    "ALKS_2026-12-16": {
+      "symbol": "ALKS",
+      "date": "2026-12-16",
+      "direction": "long",
+      "entryTime": "2026-12-16T15:56:00Z",
+      "entryPrice": 63.665,
+      "shares": 79,
+      "convictionScore": 0.0006,
+      "allocDollar": 5004.14,
+      "stopPrice": 61.75505,
+      "targetPrice": 66.2116,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0066,
+      "pctChangeAtScreen": 3.9513,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "ALKS261218C00065000",
+      "optionStrike": "65",
+      "optionExpiration": "2026-12-18",
+      "optionEntryPrice": 0.8,
+      "optionEntryTime": "2026-12-16T15:57:53.984064+00:00",
+      "optionContracts": 62,
+      "optionPricedVia": "trade"
+    },
     "ORCL_2026-12-15": {
       "symbol": "ORCL",
       "date": "2026-12-15",
@@ -4889,8 +4913,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T15:55:50.402400+00:00",
-    "lastCheckEt": "2026-12-16T10:55:50.376455-05:00",
+    "lastCheckAt": "2026-12-16T15:57:50.364594+00:00",
+    "lastCheckEt": "2026-12-16T10:57:50.362790-05:00",
     "status": "ok"
   }
 }
