@@ -1,5 +1,29 @@
 {
   "trades": {
+    "JBL_2026-12-16": {
+      "symbol": "JBL",
+      "date": "2026-12-16",
+      "direction": "short",
+      "entryTime": "2026-12-16T16:25:00Z",
+      "entryPrice": 271.415,
+      "shares": 18,
+      "convictionScore": 0.001,
+      "allocDollar": 5007.65,
+      "stopPrice": 279.55745,
+      "targetPrice": 260.5584,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0122,
+      "pctChangeAtScreen": -5.4567,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "JBL261218P00272500",
+      "optionStrike": "272.5",
+      "optionExpiration": "2026-12-18",
+      "optionEntryPrice": 7.1,
+      "optionEntryTime": "2026-12-16T16:26:03.663342+00:00",
+      "optionContracts": 7,
+      "optionPricedVia": "trade"
+    },
     "ALKS_2026-12-16": {
       "symbol": "ALKS",
       "date": "2026-12-16",
@@ -23,10 +47,10 @@
       "optionEntryTime": "2026-12-16T15:57:53.984064+00:00",
       "optionContracts": 62,
       "optionPricedVia": "trade",
-      "lastPrice": 64.18,
-      "lastPriceAt": "2026-12-16T16:23:00Z",
-      "unrealizedDollar": 40.69,
-      "unrealizedPct": 0.8089
+      "lastPrice": 64.51,
+      "lastPriceAt": "2026-12-16T16:24:00Z",
+      "unrealizedDollar": 66.76,
+      "unrealizedPct": 1.3273
     },
     "ORCL_2026-12-15": {
       "symbol": "ORCL",
@@ -4917,8 +4941,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T16:24:56.968426+00:00",
-    "lastCheckEt": "2026-12-16T11:24:56.966681-05:00",
+    "lastCheckAt": "2026-12-16T16:25:59.801195+00:00",
+    "lastCheckEt": "2026-12-16T11:25:59.799475-05:00",
     "status": "ok"
   }
 }
