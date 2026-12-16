@@ -3527,5 +3527,19 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 44.78,
     "allocDollar": 5006.42
+  },
+  {
+    "id": "ACN_2026-12-16_entry_2026-12-16T20:00:54.487855+00:00",
+    "tradeId": "ACN_2026-12-16",
+    "action": "entry",
+    "createdAt": "2026-12-16T20:00:54.487858+00:00",
+    "symbol": "ACN",
+    "direction": "short",
+    "optionSymbol": "ACN261218P00217500",
+    "contracts": 5,
+    "optionEntryPriceAtScreen": 9.88,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 216.75,
+    "allocDollar": 5241.42
   }
 ]
