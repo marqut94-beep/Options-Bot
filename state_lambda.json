@@ -22,7 +22,11 @@
       "optionEntryPrice": 0.8,
       "optionEntryTime": "2026-12-16T15:57:53.984064+00:00",
       "optionContracts": 62,
-      "optionPricedVia": "trade"
+      "optionPricedVia": "trade",
+      "lastPrice": 63.785,
+      "lastPriceAt": "2026-12-16T15:57:00Z",
+      "unrealizedDollar": 9.48,
+      "unrealizedPct": 0.1885
     },
     "ORCL_2026-12-15": {
       "symbol": "ORCL",
@@ -4913,8 +4917,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T15:57:50.364594+00:00",
-    "lastCheckEt": "2026-12-16T10:57:50.362790-05:00",
+    "lastCheckAt": "2026-12-16T15:57:59.866319+00:00",
+    "lastCheckEt": "2026-12-16T10:57:59.864077-05:00",
     "status": "ok"
   }
 }
