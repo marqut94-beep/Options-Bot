@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-16T19:46:54.174273+00:00",
       "optionContracts": 58,
       "optionPricedVia": "trade",
-      "lastPrice": 44.46,
-      "lastPriceAt": "2026-12-16T19:57:00Z",
-      "unrealizedDollar": 35.84,
-      "unrealizedPct": 0.7146
+      "lastPrice": 44.54,
+      "lastPriceAt": "2026-12-16T19:58:00Z",
+      "unrealizedDollar": 26.88,
+      "unrealizedPct": 0.536
     },
     "JBL_2026-12-16": {
       "symbol": "JBL",
@@ -87,10 +87,10 @@
       "optionEntryTime": "2026-12-16T15:57:53.984064+00:00",
       "optionContracts": 62,
       "optionPricedVia": "trade",
-      "lastPrice": 67.8967,
-      "lastPriceAt": "2026-12-16T19:57:00Z",
-      "unrealizedDollar": 320.82,
-      "unrealizedPct": 6.3787,
+      "lastPrice": 68.01,
+      "lastPriceAt": "2026-12-16T19:58:00Z",
+      "unrealizedDollar": 328.87,
+      "unrealizedPct": 6.5387,
       "partialExitPrice": 66.2116,
       "partialExitTime": "2026-12-16T17:53:00Z",
       "partialDollarPnl": 20.37,
@@ -4990,8 +4990,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T19:58:50.341348+00:00",
-    "lastCheckEt": "2026-12-16T14:58:50.339510-05:00",
+    "lastCheckAt": "2026-12-16T19:59:50.259200+00:00",
+    "lastCheckEt": "2026-12-16T14:59:50.225278-05:00",
     "status": "ok"
   }
 }
