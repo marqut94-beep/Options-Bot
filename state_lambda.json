@@ -1,5 +1,29 @@
 {
   "trades": {
+    "LYB_2026-12-16": {
+      "symbol": "LYB",
+      "date": "2026-12-16",
+      "direction": "short",
+      "entryTime": "2026-12-16T19:45:00Z",
+      "entryPrice": 44.78,
+      "shares": 112,
+      "convictionScore": 0.0009,
+      "allocDollar": 5006.42,
+      "stopPrice": 46.123400000000004,
+      "targetPrice": 42.9888,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0103,
+      "pctChangeAtScreen": -3.7403,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "LYB261218P00045000",
+      "optionStrike": "45",
+      "optionExpiration": "2026-12-18",
+      "optionEntryPrice": 0.85,
+      "optionEntryTime": "2026-12-16T19:46:54.174273+00:00",
+      "optionContracts": 58,
+      "optionPricedVia": "trade"
+    },
     "JBL_2026-12-16": {
       "symbol": "JBL",
       "date": "2026-12-16",
@@ -59,10 +83,10 @@
       "optionEntryTime": "2026-12-16T15:57:53.984064+00:00",
       "optionContracts": 62,
       "optionPricedVia": "trade",
-      "lastPrice": 67.495,
-      "lastPriceAt": "2026-12-16T19:44:00Z",
-      "unrealizedDollar": 292.3,
-      "unrealizedPct": 5.8117,
+      "lastPrice": 67.55,
+      "lastPriceAt": "2026-12-16T19:45:00Z",
+      "unrealizedDollar": 296.2,
+      "unrealizedPct": 5.8893,
       "partialExitPrice": 66.2116,
       "partialExitTime": "2026-12-16T17:53:00Z",
       "partialDollarPnl": 20.37,
@@ -4962,8 +4986,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T19:45:50.304642+00:00",
-    "lastCheckEt": "2026-12-16T14:45:50.302845-05:00",
+    "lastCheckAt": "2026-12-16T19:46:50.308219+00:00",
+    "lastCheckEt": "2026-12-16T14:46:50.306450-05:00",
     "status": "ok"
   }
 }
