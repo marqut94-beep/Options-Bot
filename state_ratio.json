@@ -17,10 +17,10 @@
       "pctChangeAtScreen": 8.4742,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 66.43,
-      "lastPriceAt": "2026-12-16T18:11:00Z",
-      "unrealizedDollar": -0.0,
-      "unrealizedPct": -0.0075
+      "lastPrice": 66.395,
+      "lastPriceAt": "2026-12-16T18:12:00Z",
+      "unrealizedDollar": -0.04,
+      "unrealizedPct": -0.0602
     },
     "HBAN_2026-12-11": {
       "symbol": "HBAN",
@@ -1973,8 +1973,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T18:12:12.718728+00:00",
-    "lastCheckEt": "2026-12-16T13:12:12.701832-05:00",
+    "lastCheckAt": "2026-12-16T18:13:13.011288+00:00",
+    "lastCheckEt": "2026-12-16T13:13:13.010420-05:00",
     "status": "ok"
   }
 }
