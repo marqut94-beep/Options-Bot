@@ -3476,5 +3476,19 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 63.665,
     "allocDollar": 5004.14
+  },
+  {
+    "id": "JBL_2026-12-16_entry_2026-12-16T16:26:03.663365+00:00",
+    "tradeId": "JBL_2026-12-16",
+    "action": "entry",
+    "createdAt": "2026-12-16T16:26:03.663368+00:00",
+    "symbol": "JBL",
+    "direction": "short",
+    "optionSymbol": "JBL261218P00272500",
+    "contracts": 7,
+    "optionEntryPriceAtScreen": 7.1,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 271.415,
+    "allocDollar": 5007.65
   }
 ]
