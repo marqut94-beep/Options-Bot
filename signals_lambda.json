@@ -3513,5 +3513,19 @@
     "contracts": 7,
     "needsRobinhoodPricing": false,
     "reason": "stop"
+  },
+  {
+    "id": "LYB_2026-12-16_entry_2026-12-16T19:46:54.174295+00:00",
+    "tradeId": "LYB_2026-12-16",
+    "action": "entry",
+    "createdAt": "2026-12-16T19:46:54.174299+00:00",
+    "symbol": "LYB",
+    "direction": "short",
+    "optionSymbol": "LYB261218P00045000",
+    "contracts": 58,
+    "optionEntryPriceAtScreen": 0.85,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 44.78,
+    "allocDollar": 5006.42
   }
 ]
