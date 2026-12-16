@@ -11,7 +11,7 @@
       "allocDollar": 50.36,
       "stopPrice": 45.9792,
       "targetPrice": 42.8544,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0289,
       "pctChangeAtScreen": -4.0413,
@@ -20,7 +20,12 @@
       "lastPrice": 44.61,
       "lastPriceAt": "2026-12-16T20:53:00Z",
       "unrealizedDollar": 0.03,
-      "unrealizedPct": 0.0672
+      "unrealizedPct": 0.0672,
+      "exitTime": "2026-12-16T20:55:50.175920+00:00",
+      "exitPrice": 44.65,
+      "exitReason": "eod",
+      "returnPct": -0.0224,
+      "dollarPnl": -0.01
     },
     "ALKS_2026-12-16": {
       "symbol": "ALKS",
@@ -33,7 +38,7 @@
       "allocDollar": 66.79,
       "stopPrice": 64.44195,
       "targetPrice": 69.0924,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 3.3428,
       "pctChangeAtScreen": 8.4742,
@@ -42,7 +47,12 @@
       "lastPrice": 68.04,
       "lastPriceAt": "2026-12-16T20:53:00Z",
       "unrealizedDollar": 1.61,
-      "unrealizedPct": 2.4159
+      "unrealizedPct": 2.4159,
+      "exitTime": "2026-12-16T20:55:50.371511+00:00",
+      "exitPrice": 68.235,
+      "exitReason": "eod",
+      "returnPct": 2.7094,
+      "dollarPnl": 1.8
     },
     "HBAN_2026-12-11": {
       "symbol": "HBAN",
@@ -1991,8 +2001,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T20:54:49.878991+00:00",
-    "lastCheckEt": "2026-12-16T15:54:49.878194-05:00",
+    "lastCheckAt": "2026-12-16T20:55:49.955090+00:00",
+    "lastCheckEt": "2026-12-16T15:55:49.954239-05:00",
     "status": "ok"
   }
 }
