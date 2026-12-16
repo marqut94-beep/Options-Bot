@@ -1195,5 +1195,21 @@
     "direction": "short",
     "stockEntryPrice": 44.64,
     "allocDollar": 50.36
+  },
+  {
+    "id": "LYB_2026-12-16_exit_close_all_2026-12-16T20:55:50.175953+00:00",
+    "tradeId": "LYB_2026-12-16",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-16T20:55:50.175957+00:00",
+    "symbol": "LYB",
+    "reason": "eod"
+  },
+  {
+    "id": "ALKS_2026-12-16_exit_close_all_2026-12-16T20:55:50.371545+00:00",
+    "tradeId": "ALKS_2026-12-16",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-16T20:55:50.371550+00:00",
+    "symbol": "ALKS",
+    "reason": "eod"
   }
 ]
