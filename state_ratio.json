@@ -1,5 +1,23 @@
 {
   "trades": {
+    "ALKS_2026-12-16": {
+      "symbol": "ALKS",
+      "date": "2026-12-16",
+      "direction": "long",
+      "entryTime": "2026-12-16T18:09:00Z",
+      "entryPrice": 66.435,
+      "shares": 1,
+      "convictionScore": 0.2238,
+      "allocDollar": 66.79,
+      "stopPrice": 64.44195,
+      "targetPrice": 69.0924,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 3.3428,
+      "pctChangeAtScreen": 8.4742,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "HBAN_2026-12-11": {
       "symbol": "HBAN",
       "date": "2026-12-11",
@@ -1951,8 +1969,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T18:09:12.884467+00:00",
-    "lastCheckEt": "2026-12-16T13:09:12.883674-05:00",
+    "lastCheckAt": "2026-12-16T18:10:12.738664+00:00",
+    "lastCheckEt": "2026-12-16T13:10:12.717770-05:00",
     "status": "ok"
   }
 }
