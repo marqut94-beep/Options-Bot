@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-16T16:26:03.663342+00:00",
       "optionContracts": 7,
       "optionPricedVia": "trade",
-      "lastPrice": 270.28,
-      "lastPriceAt": "2026-12-16T17:49:00Z",
-      "unrealizedDollar": 20.43,
-      "unrealizedPct": 0.4182
+      "lastPrice": 270.12,
+      "lastPriceAt": "2026-12-16T17:53:00Z",
+      "unrealizedDollar": 23.31,
+      "unrealizedPct": 0.4771
     },
     "ALKS_2026-12-16": {
       "symbol": "ALKS",
@@ -40,7 +40,7 @@
       "stopPrice": 61.75505,
       "targetPrice": 66.2116,
       "status": "open",
-      "partialTaken": false,
+      "partialTaken": true,
       "relVol": 2.0066,
       "pctChangeAtScreen": 3.9513,
       "dataSource": "alpaca-sip",
@@ -54,7 +54,16 @@
       "lastPrice": 65.98,
       "lastPriceAt": "2026-12-16T17:49:00Z",
       "unrealizedDollar": 182.89,
-      "unrealizedPct": 3.6362
+      "unrealizedPct": 3.6362,
+      "partialExitPrice": 66.2116,
+      "partialExitTime": "2026-12-16T17:53:00Z",
+      "partialDollarPnl": 20.37,
+      "sharesPartial": 8,
+      "sharesRemainder": 71,
+      "remainderFloor": 64.9383,
+      "remainderTarget": 71.3048,
+      "optionContractsPartial": 6,
+      "optionContractsRemainder": 56
     },
     "ORCL_2026-12-15": {
       "symbol": "ORCL",
@@ -4945,8 +4954,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T17:50:53.894000+00:00",
-    "lastCheckEt": "2026-12-16T12:50:53.880101-05:00",
+    "lastCheckAt": "2026-12-16T17:54:01.443249+00:00",
+    "lastCheckEt": "2026-12-16T12:54:01.441317-05:00",
     "status": "ok"
   }
 }
