@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-16T16:26:03.663342+00:00",
       "optionContracts": 7,
       "optionPricedVia": "trade",
-      "lastPrice": 271.48,
-      "lastPriceAt": "2026-12-16T18:36:00Z",
-      "unrealizedDollar": -1.17,
-      "unrealizedPct": -0.0239
+      "lastPrice": 271.895,
+      "lastPriceAt": "2026-12-16T18:37:00Z",
+      "unrealizedDollar": -8.64,
+      "unrealizedPct": -0.1769
     },
     "ALKS_2026-12-16": {
       "symbol": "ALKS",
@@ -51,10 +51,10 @@
       "optionEntryTime": "2026-12-16T15:57:53.984064+00:00",
       "optionContracts": 62,
       "optionPricedVia": "trade",
-      "lastPrice": 66.369,
-      "lastPriceAt": "2026-12-16T18:36:00Z",
-      "unrealizedDollar": 212.35,
-      "unrealizedPct": 4.2221,
+      "lastPrice": 66.32,
+      "lastPriceAt": "2026-12-16T18:37:00Z",
+      "unrealizedDollar": 208.87,
+      "unrealizedPct": 4.153,
       "partialExitPrice": 66.2116,
       "partialExitTime": "2026-12-16T17:53:00Z",
       "partialDollarPnl": 20.37,
@@ -4954,8 +4954,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T18:37:53.008937+00:00",
-    "lastCheckEt": "2026-12-16T13:37:53.007151-05:00",
+    "lastCheckAt": "2026-12-16T18:38:50.344645+00:00",
+    "lastCheckEt": "2026-12-16T13:38:50.342814-05:00",
     "status": "ok"
   }
 }
