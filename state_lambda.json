@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-16T20:00:54.487830+00:00",
       "optionContracts": 5,
       "optionPricedVia": "trade",
-      "lastPrice": 218.075,
-      "lastPriceAt": "2026-12-16T20:15:00Z",
-      "unrealizedDollar": -31.8,
-      "unrealizedPct": -0.6113
+      "lastPrice": 218.23,
+      "lastPriceAt": "2026-12-16T20:16:00Z",
+      "unrealizedDollar": -35.52,
+      "unrealizedPct": -0.6828
     },
     "LYB_2026-12-16": {
       "symbol": "LYB",
@@ -52,7 +52,7 @@
       "optionContracts": 58,
       "optionPricedVia": "trade",
       "lastPrice": 44.59,
-      "lastPriceAt": "2026-12-16T20:15:00Z",
+      "lastPriceAt": "2026-12-16T20:16:00Z",
       "unrealizedDollar": 21.28,
       "unrealizedPct": 0.4243
     },
@@ -115,10 +115,10 @@
       "optionEntryTime": "2026-12-16T15:57:53.984064+00:00",
       "optionContracts": 62,
       "optionPricedVia": "trade",
-      "lastPrice": 68.5925,
-      "lastPriceAt": "2026-12-16T20:15:00Z",
-      "unrealizedDollar": 370.22,
-      "unrealizedPct": 7.361,
+      "lastPrice": 68.47,
+      "lastPriceAt": "2026-12-16T20:16:00Z",
+      "unrealizedDollar": 361.52,
+      "unrealizedPct": 7.188,
       "partialExitPrice": 66.2116,
       "partialExitTime": "2026-12-16T17:53:00Z",
       "partialDollarPnl": 20.37,
@@ -5018,8 +5018,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T20:16:50.384650+00:00",
-    "lastCheckEt": "2026-12-16T15:16:50.346655-05:00",
+    "lastCheckAt": "2026-12-16T20:17:50.447393+00:00",
+    "lastCheckEt": "2026-12-16T15:17:50.445536-05:00",
     "status": "ok"
   }
 }
