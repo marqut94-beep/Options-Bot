@@ -3462,5 +3462,19 @@
     "contracts": 14,
     "needsRobinhoodPricing": false,
     "reason": "eod"
+  },
+  {
+    "id": "ALKS_2026-12-16_entry_2026-12-16T15:57:53.984088+00:00",
+    "tradeId": "ALKS_2026-12-16",
+    "action": "entry",
+    "createdAt": "2026-12-16T15:57:53.984092+00:00",
+    "symbol": "ALKS",
+    "direction": "long",
+    "optionSymbol": "ALKS261218C00065000",
+    "contracts": 62,
+    "optionEntryPriceAtScreen": 0.8,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 63.665,
+    "allocDollar": 5004.14
   }
 ]
