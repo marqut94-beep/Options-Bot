@@ -1327,5 +1327,15 @@
     "createdAt": "2026-12-11T20:55:13.045270+00:00",
     "symbol": "HBAN",
     "reason": "eod"
+  },
+  {
+    "id": "ALKS_2026-12-16_entry_2026-12-16T18:10:15.909321+00:00",
+    "tradeId": "ALKS_2026-12-16",
+    "action": "entry",
+    "createdAt": "2026-12-16T18:10:15.909332+00:00",
+    "symbol": "ALKS",
+    "direction": "long",
+    "stockEntryPrice": 66.435,
+    "allocDollar": 66.79
   }
 ]
