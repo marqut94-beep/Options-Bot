@@ -3490,5 +3490,17 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 271.415,
     "allocDollar": 5007.65
+  },
+  {
+    "id": "ALKS_2026-12-16_exit_close_partial_2026-12-16T17:54:01.922610+00:00",
+    "tradeId": "ALKS_2026-12-16",
+    "action": "exit_close_partial",
+    "createdAt": "2026-12-16T17:54:01.922627+00:00",
+    "symbol": "ALKS",
+    "optionSymbol": "ALKS261218C00065000",
+    "contracts": 6,
+    "needsRobinhoodPricing": false,
+    "partialExitPct": 0.1,
+    "reason": "target"
   }
 ]
