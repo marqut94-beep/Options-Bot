@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-16T20:00:54.487830+00:00",
       "optionContracts": 5,
       "optionPricedVia": "trade",
-      "lastPrice": 217,
-      "lastPriceAt": "2026-12-16T20:00:00Z",
-      "unrealizedDollar": -6.0,
-      "unrealizedPct": -0.1153
+      "lastPrice": 216.695,
+      "lastPriceAt": "2026-12-16T20:01:00Z",
+      "unrealizedDollar": 1.32,
+      "unrealizedPct": 0.0254
     },
     "LYB_2026-12-16": {
       "symbol": "LYB",
@@ -51,10 +51,10 @@
       "optionEntryTime": "2026-12-16T19:46:54.174273+00:00",
       "optionContracts": 58,
       "optionPricedVia": "trade",
-      "lastPrice": 44.56,
-      "lastPriceAt": "2026-12-16T20:00:00Z",
-      "unrealizedDollar": 24.64,
-      "unrealizedPct": 0.4913
+      "lastPrice": 44.55,
+      "lastPriceAt": "2026-12-16T20:01:00Z",
+      "unrealizedDollar": 25.76,
+      "unrealizedPct": 0.5136
     },
     "JBL_2026-12-16": {
       "symbol": "JBL",
@@ -115,10 +115,10 @@
       "optionEntryTime": "2026-12-16T15:57:53.984064+00:00",
       "optionContracts": 62,
       "optionPricedVia": "trade",
-      "lastPrice": 67.79,
-      "lastPriceAt": "2026-12-16T20:00:00Z",
-      "unrealizedDollar": 313.25,
-      "unrealizedPct": 6.2281,
+      "lastPrice": 67.745,
+      "lastPriceAt": "2026-12-16T20:01:00Z",
+      "unrealizedDollar": 310.05,
+      "unrealizedPct": 6.1646,
       "partialExitPrice": 66.2116,
       "partialExitTime": "2026-12-16T17:53:00Z",
       "partialDollarPnl": 20.37,
@@ -5018,8 +5018,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T20:01:50.239192+00:00",
-    "lastCheckEt": "2026-12-16T15:01:50.213241-05:00",
+    "lastCheckAt": "2026-12-16T20:02:50.359658+00:00",
+    "lastCheckEt": "2026-12-16T15:02:50.333682-05:00",
     "status": "ok"
   }
 }
