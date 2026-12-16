@@ -3502,5 +3502,16 @@
     "needsRobinhoodPricing": false,
     "partialExitPct": 0.1,
     "reason": "target"
+  },
+  {
+    "id": "JBL_2026-12-16_exit_close_all_2026-12-16T18:59:04.187619+00:00",
+    "tradeId": "JBL_2026-12-16",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-16T18:59:04.187623+00:00",
+    "symbol": "JBL",
+    "optionSymbol": "JBL261218P00272500",
+    "contracts": 7,
+    "needsRobinhoodPricing": false,
+    "reason": "stop"
   }
 ]
