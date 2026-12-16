@@ -1,5 +1,29 @@
 {
   "trades": {
+    "ACN_2026-12-16": {
+      "symbol": "ACN",
+      "date": "2026-12-16",
+      "direction": "short",
+      "entryTime": "2026-12-16T19:59:00Z",
+      "entryPrice": 216.75,
+      "shares": 24,
+      "convictionScore": 0.0322,
+      "allocDollar": 5241.42,
+      "stopPrice": 223.2525,
+      "targetPrice": 208.07999999999998,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.3863,
+      "pctChangeAtScreen": -3.2668,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "ACN261218P00217500",
+      "optionStrike": "217.5",
+      "optionExpiration": "2026-12-18",
+      "optionEntryPrice": 9.88,
+      "optionEntryTime": "2026-12-16T20:00:54.487830+00:00",
+      "optionContracts": 5,
+      "optionPricedVia": "trade"
+    },
     "LYB_2026-12-16": {
       "symbol": "LYB",
       "date": "2026-12-16",
@@ -23,10 +47,10 @@
       "optionEntryTime": "2026-12-16T19:46:54.174273+00:00",
       "optionContracts": 58,
       "optionPricedVia": "trade",
-      "lastPrice": 44.54,
-      "lastPriceAt": "2026-12-16T19:58:00Z",
-      "unrealizedDollar": 26.88,
-      "unrealizedPct": 0.536
+      "lastPrice": 44.56,
+      "lastPriceAt": "2026-12-16T19:59:00Z",
+      "unrealizedDollar": 24.64,
+      "unrealizedPct": 0.4913
     },
     "JBL_2026-12-16": {
       "symbol": "JBL",
@@ -87,10 +111,10 @@
       "optionEntryTime": "2026-12-16T15:57:53.984064+00:00",
       "optionContracts": 62,
       "optionPricedVia": "trade",
-      "lastPrice": 68.01,
-      "lastPriceAt": "2026-12-16T19:58:00Z",
-      "unrealizedDollar": 328.87,
-      "unrealizedPct": 6.5387,
+      "lastPrice": 68.205,
+      "lastPriceAt": "2026-12-16T19:59:00Z",
+      "unrealizedDollar": 342.71,
+      "unrealizedPct": 6.8139,
       "partialExitPrice": 66.2116,
       "partialExitTime": "2026-12-16T17:53:00Z",
       "partialDollarPnl": 20.37,
@@ -4990,8 +5014,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T19:59:50.259200+00:00",
-    "lastCheckEt": "2026-12-16T14:59:50.225278-05:00",
+    "lastCheckAt": "2026-12-16T20:00:50.419416+00:00",
+    "lastCheckEt": "2026-12-16T15:00:50.377476-05:00",
     "status": "ok"
   }
 }
