@@ -3541,5 +3541,38 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 216.75,
     "allocDollar": 5241.42
+  },
+  {
+    "id": "ACN_2026-12-16_exit_close_all_2026-12-16T20:56:50.716375+00:00",
+    "tradeId": "ACN_2026-12-16",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-16T20:56:50.716378+00:00",
+    "symbol": "ACN",
+    "optionSymbol": "ACN261218P00217500",
+    "contracts": 5,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "LYB_2026-12-16_exit_close_all_2026-12-16T20:56:51.107587+00:00",
+    "tradeId": "LYB_2026-12-16",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-16T20:56:51.107591+00:00",
+    "symbol": "LYB",
+    "optionSymbol": "LYB261218P00045000",
+    "contracts": 58,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "ALKS_2026-12-16_exit_close_all_2026-12-16T20:56:51.493851+00:00",
+    "tradeId": "ALKS_2026-12-16",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-16T20:56:51.493856+00:00",
+    "symbol": "ALKS",
+    "optionSymbol": "ALKS261218C00065000",
+    "contracts": 56,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
