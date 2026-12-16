@@ -11,7 +11,7 @@
       "allocDollar": 5241.42,
       "stopPrice": 223.2525,
       "targetPrice": 208.07999999999998,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.3863,
       "pctChangeAtScreen": -3.2668,
@@ -26,7 +26,15 @@
       "lastPrice": 220.52,
       "lastPriceAt": "2026-12-16T20:53:00Z",
       "unrealizedDollar": -90.48,
-      "unrealizedPct": -1.7393
+      "unrealizedPct": -1.7393,
+      "optionExitPrice": 8.05,
+      "optionExitTime": "2026-12-16T20:56:50.716334+00:00",
+      "optionReturnPct": -18.5223,
+      "exitTime": "2026-12-16T20:56:50.716361+00:00",
+      "exitPrice": 220.72,
+      "exitReason": "eod",
+      "returnPct": -1.8316,
+      "dollarPnl": -95.28
     },
     "LYB_2026-12-16": {
       "symbol": "LYB",
@@ -39,7 +47,7 @@
       "allocDollar": 5006.42,
       "stopPrice": 46.123400000000004,
       "targetPrice": 42.9888,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0103,
       "pctChangeAtScreen": -3.7403,
@@ -54,7 +62,15 @@
       "lastPrice": 44.61,
       "lastPriceAt": "2026-12-16T20:53:00Z",
       "unrealizedDollar": 19.04,
-      "unrealizedPct": 0.3796
+      "unrealizedPct": 0.3796,
+      "optionExitPrice": 0.89,
+      "optionExitTime": "2026-12-16T20:56:51.107532+00:00",
+      "optionReturnPct": 4.7059,
+      "exitTime": "2026-12-16T20:56:51.107570+00:00",
+      "exitPrice": 44.66,
+      "exitReason": "eod",
+      "returnPct": 0.268,
+      "dollarPnl": 13.44
     },
     "JBL_2026-12-16": {
       "symbol": "JBL",
@@ -103,7 +119,7 @@
       "allocDollar": 5004.14,
       "stopPrice": 61.75505,
       "targetPrice": 66.2116,
-      "status": "open",
+      "status": "closed",
       "partialTaken": true,
       "relVol": 2.0066,
       "pctChangeAtScreen": 3.9513,
@@ -127,7 +143,15 @@
       "remainderFloor": 64.9383,
       "remainderTarget": 71.3048,
       "optionContractsPartial": 6,
-      "optionContractsRemainder": 56
+      "optionContractsRemainder": 56,
+      "optionExitPrice": 3.4,
+      "optionExitTime": "2026-12-16T20:56:51.493583+00:00",
+      "optionReturnPct": 325.0,
+      "exitTime": "2026-12-16T20:56:51.493611+00:00",
+      "exitPrice": 68.13,
+      "exitReason": "eod",
+      "returnPct": 6.7081,
+      "dollarPnl": 337.38
     },
     "ORCL_2026-12-15": {
       "symbol": "ORCL",
@@ -5018,8 +5042,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-16T20:54:50.348852+00:00",
-    "lastCheckEt": "2026-12-16T15:54:50.318748-05:00",
+    "lastCheckAt": "2026-12-16T20:56:50.289891+00:00",
+    "lastCheckEt": "2026-12-16T15:56:50.287972-05:00",
     "status": "ok"
   }
 }
