@@ -3588,5 +3588,19 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 67.4,
     "allocDollar": 5007.83
+  },
+  {
+    "id": "KMX_2026-12-17_entry_2026-12-17T18:42:54.174482+00:00",
+    "tradeId": "KMX_2026-12-17",
+    "action": "entry",
+    "createdAt": "2026-12-17T18:42:54.174485+00:00",
+    "symbol": "KMX",
+    "direction": "long",
+    "optionSymbol": "KMX261218C00057500",
+    "contracts": 60,
+    "optionEntryPriceAtScreen": 0.82,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 56.55,
+    "allocDollar": 5000.61
   }
 ]
