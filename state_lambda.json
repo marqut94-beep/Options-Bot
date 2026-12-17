@@ -1,5 +1,29 @@
 {
   "trades": {
+    "KMX_2026-12-17": {
+      "symbol": "KMX",
+      "date": "2026-12-17",
+      "direction": "long",
+      "entryTime": "2026-12-17T18:41:00Z",
+      "entryPrice": 56.55,
+      "shares": 88,
+      "convictionScore": 0.0001,
+      "allocDollar": 5000.61,
+      "stopPrice": 54.8535,
+      "targetPrice": 58.812,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.001,
+      "pctChangeAtScreen": 6.6981,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "KMX261218C00057500",
+      "optionStrike": "57.5",
+      "optionExpiration": "2026-12-18",
+      "optionEntryPrice": 0.82,
+      "optionEntryTime": "2026-12-17T18:42:54.174461+00:00",
+      "optionContracts": 60,
+      "optionPricedVia": "trade"
+    },
     "LEN_2026-12-17": {
       "symbol": "LEN",
       "date": "2026-12-17",
@@ -23,10 +47,10 @@
       "optionEntryTime": "2026-12-17T16:30:54.413862+00:00",
       "optionContracts": 47,
       "optionPricedVia": "trade",
-      "lastPrice": 67.62,
-      "lastPriceAt": "2026-12-17T18:40:00Z",
-      "unrealizedDollar": 16.28,
-      "unrealizedPct": 0.3264
+      "lastPrice": 67.73,
+      "lastPriceAt": "2026-12-17T18:41:00Z",
+      "unrealizedDollar": 24.42,
+      "unrealizedPct": 0.4896
     },
     "ACN_2026-12-16": {
       "symbol": "ACN",
@@ -5070,8 +5094,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-17T18:41:53.058485+00:00",
-    "lastCheckEt": "2026-12-17T13:41:53.012444-05:00",
+    "lastCheckAt": "2026-12-17T18:42:50.369887+00:00",
+    "lastCheckEt": "2026-12-17T13:42:50.368049-05:00",
     "status": "ok"
   }
 }
