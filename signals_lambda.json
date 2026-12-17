@@ -3602,5 +3602,27 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 56.55,
     "allocDollar": 5000.61
+  },
+  {
+    "id": "KMX_2026-12-17_exit_close_all_2026-12-17T20:55:50.869215+00:00",
+    "tradeId": "KMX_2026-12-17",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-17T20:55:50.869219+00:00",
+    "symbol": "KMX",
+    "optionSymbol": "KMX261218C00057500",
+    "contracts": 60,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
+  },
+  {
+    "id": "LEN_2026-12-17_exit_close_all_2026-12-17T20:55:51.287889+00:00",
+    "tradeId": "LEN_2026-12-17",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-17T20:55:51.287893+00:00",
+    "symbol": "LEN",
+    "optionSymbol": "LEN261218C00067000",
+    "contracts": 47,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
