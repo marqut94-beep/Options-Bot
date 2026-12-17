@@ -13,7 +13,7 @@
       "allocDollar": 5938.57,
       "stopPrice": 66.2025,
       "targetPrice": 70.98,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 3.5017,
       "pctChangeAtScreen": 5.5603,
@@ -24,7 +24,18 @@
       "optionEntryPrice": 1.23,
       "optionEntryTime": "2026-12-17T18:13:58.393074+00:00",
       "optionContracts": 48,
-      "optionPricedVia": "trade"
+      "optionPricedVia": "trade",
+      "optionExitPrice": 0.43,
+      "optionExitTime": "2026-12-17T22:02:48.304280+00:00",
+      "optionReturnPct": -65.0407,
+      "exitTime": "2026-12-17T22:02:48.304299+00:00",
+      "exitPrice": 66.2025,
+      "exitReason": "stop",
+      "returnPct": -3.403,
+      "fillBasis": "level",
+      "grossDollarPnl": -178.13,
+      "costDollar": 23.93,
+      "dollarPnl": -202.06
     },
     "GO_2026-11-11": {
       "symbol": "GO",
@@ -2539,8 +2550,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-17T18:13:56.955843+00:00",
-    "lastCheckEt": "2026-12-17T13:13:56.955368-05:00",
+    "lastCheckAt": "2026-12-17T22:02:47.960726+00:00",
+    "lastCheckEt": "2026-12-17T17:02:47.960270-05:00",
     "status": "ok"
   }
 }

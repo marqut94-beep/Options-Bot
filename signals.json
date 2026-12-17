@@ -1461,5 +1461,16 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 68.25,
     "allocDollar": 5938.57
+  },
+  {
+    "id": "LEN_2026-12-17_exit_close_all_2026-12-17T22:02:48.304308+00:00",
+    "tradeId": "LEN_2026-12-17",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-17T22:02:48.304310+00:00",
+    "symbol": "LEN",
+    "optionSymbol": "LEN261218C00068000",
+    "contracts": 48,
+    "needsRobinhoodPricing": false,
+    "reason": "stop"
   }
 ]
