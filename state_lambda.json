@@ -11,7 +11,7 @@
       "allocDollar": 5000.61,
       "stopPrice": 54.8535,
       "targetPrice": 58.812,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.001,
       "pctChangeAtScreen": 6.6981,
@@ -26,7 +26,15 @@
       "lastPrice": 56.14,
       "lastPriceAt": "2026-12-17T20:53:00Z",
       "unrealizedDollar": -36.08,
-      "unrealizedPct": -0.725
+      "unrealizedPct": -0.725,
+      "optionExitPrice": 0.75,
+      "optionExitTime": "2026-12-17T20:55:50.869176+00:00",
+      "optionReturnPct": -8.5366,
+      "exitTime": "2026-12-17T20:55:50.869203+00:00",
+      "exitPrice": 56.27,
+      "exitReason": "eod",
+      "returnPct": -0.4951,
+      "dollarPnl": -24.64
     },
     "LEN_2026-12-17": {
       "symbol": "LEN",
@@ -39,7 +47,7 @@
       "allocDollar": 5007.83,
       "stopPrice": 65.378,
       "targetPrice": 70.096,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0125,
       "pctChangeAtScreen": 4.2456,
@@ -54,7 +62,15 @@
       "lastPrice": 66.27,
       "lastPriceAt": "2026-12-17T20:53:00Z",
       "unrealizedDollar": -83.62,
-      "unrealizedPct": -1.6766
+      "unrealizedPct": -1.6766,
+      "optionExitPrice": 0.75,
+      "optionExitTime": "2026-12-17T20:55:51.287849+00:00",
+      "optionReturnPct": -28.5714,
+      "exitTime": "2026-12-17T20:55:51.287877+00:00",
+      "exitPrice": 66.22,
+      "exitReason": "eod",
+      "returnPct": -1.7507,
+      "dollarPnl": -87.32
     },
     "ACN_2026-12-16": {
       "symbol": "ACN",
@@ -5098,8 +5114,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-17T20:54:50.348320+00:00",
-    "lastCheckEt": "2026-12-17T15:54:50.308992-05:00",
+    "lastCheckAt": "2026-12-17T20:55:50.449190+00:00",
+    "lastCheckEt": "2026-12-17T15:55:50.411142-05:00",
     "status": "ok"
   }
 }
