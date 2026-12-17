@@ -22,7 +22,11 @@
       "optionEntryPrice": 0.82,
       "optionEntryTime": "2026-12-17T18:42:54.174461+00:00",
       "optionContracts": 60,
-      "optionPricedVia": "trade"
+      "optionPricedVia": "trade",
+      "lastPrice": 56.555,
+      "lastPriceAt": "2026-12-17T18:42:00Z",
+      "unrealizedDollar": 0.44,
+      "unrealizedPct": 0.0088
     },
     "LEN_2026-12-17": {
       "symbol": "LEN",
@@ -47,10 +51,10 @@
       "optionEntryTime": "2026-12-17T16:30:54.413862+00:00",
       "optionContracts": 47,
       "optionPricedVia": "trade",
-      "lastPrice": 67.73,
-      "lastPriceAt": "2026-12-17T18:41:00Z",
-      "unrealizedDollar": 24.42,
-      "unrealizedPct": 0.4896
+      "lastPrice": 67.68,
+      "lastPriceAt": "2026-12-17T18:42:00Z",
+      "unrealizedDollar": 20.72,
+      "unrealizedPct": 0.4154
     },
     "ACN_2026-12-16": {
       "symbol": "ACN",
@@ -5094,8 +5098,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-17T18:42:50.369887+00:00",
-    "lastCheckEt": "2026-12-17T13:42:50.368049-05:00",
+    "lastCheckAt": "2026-12-17T18:43:50.404958+00:00",
+    "lastCheckEt": "2026-12-17T13:43:50.403065-05:00",
     "status": "ok"
   }
 }
