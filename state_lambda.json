@@ -1,5 +1,29 @@
 {
   "trades": {
+    "LEN_2026-12-17": {
+      "symbol": "LEN",
+      "date": "2026-12-17",
+      "direction": "long",
+      "entryTime": "2026-12-17T16:29:00Z",
+      "entryPrice": 67.4,
+      "shares": 74,
+      "convictionScore": 0.001,
+      "allocDollar": 5007.83,
+      "stopPrice": 65.378,
+      "targetPrice": 70.096,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0125,
+      "pctChangeAtScreen": 4.2456,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "LEN261218C00067000",
+      "optionStrike": "67",
+      "optionExpiration": "2026-12-18",
+      "optionEntryPrice": 1.05,
+      "optionEntryTime": "2026-12-17T16:30:54.413862+00:00",
+      "optionContracts": 47,
+      "optionPricedVia": "trade"
+    },
     "ACN_2026-12-16": {
       "symbol": "ACN",
       "date": "2026-12-16",
@@ -5042,8 +5066,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-17T16:28:54.747834+00:00",
-    "lastCheckEt": "2026-12-17T11:28:54.709833-05:00",
+    "lastCheckAt": "2026-12-17T16:30:50.298267+00:00",
+    "lastCheckEt": "2026-12-17T11:30:50.296401-05:00",
     "status": "ok"
   }
 }
