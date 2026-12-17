@@ -1447,5 +1447,19 @@
     "contracts": null,
     "needsRobinhoodPricing": false,
     "reason": "eod"
+  },
+  {
+    "id": "LEN_2026-12-17_entry_2026-12-17T18:13:58.393091+00:00",
+    "tradeId": "LEN_2026-12-17",
+    "action": "entry",
+    "createdAt": "2026-12-17T18:13:58.393093+00:00",
+    "symbol": "LEN",
+    "direction": "long",
+    "optionSymbol": "LEN261218C00068000",
+    "contracts": 48,
+    "optionEntryPriceAtScreen": 1.23,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 68.25,
+    "allocDollar": 5938.57
   }
 ]
