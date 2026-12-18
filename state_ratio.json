@@ -17,10 +17,10 @@
       "pctChangeAtScreen": 4.6179,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 31.395,
-      "lastPriceAt": "2026-12-18T19:31:00Z",
-      "unrealizedDollar": -0.19,
-      "unrealizedPct": -0.3017
+      "lastPrice": 31.365,
+      "lastPriceAt": "2026-12-18T19:32:00Z",
+      "unrealizedDollar": -0.25,
+      "unrealizedPct": -0.397
     },
     "LYB_2026-12-16": {
       "symbol": "LYB",
@@ -2027,8 +2027,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-18T19:32:12.881035+00:00",
-    "lastCheckEt": "2026-12-18T14:32:12.880213-05:00",
+    "lastCheckAt": "2026-12-18T19:33:12.816589+00:00",
+    "lastCheckEt": "2026-12-18T14:33:12.815752-05:00",
     "status": "ok"
   }
 }
