@@ -11,7 +11,7 @@
       "allocDollar": 50.0,
       "stopPrice": 30.545299999999997,
       "targetPrice": 32.7496,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0,
       "pctChangeAtScreen": 4.6179,
@@ -20,7 +20,12 @@
       "lastPrice": 31.35,
       "lastPriceAt": "2026-12-18T20:53:00Z",
       "unrealizedDollar": -0.28,
-      "unrealizedPct": -0.4446
+      "unrealizedPct": -0.4446,
+      "exitTime": "2026-12-18T20:55:13.056839+00:00",
+      "exitPrice": 31.405,
+      "exitReason": "eod",
+      "returnPct": -0.2699,
+      "dollarPnl": -0.17
     },
     "LYB_2026-12-16": {
       "symbol": "LYB",
@@ -2027,8 +2032,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-18T20:54:12.771086+00:00",
-    "lastCheckEt": "2026-12-18T15:54:12.770292-05:00",
+    "lastCheckAt": "2026-12-18T20:55:12.828990+00:00",
+    "lastCheckEt": "2026-12-18T15:55:12.828217-05:00",
     "status": "ok"
   }
 }
