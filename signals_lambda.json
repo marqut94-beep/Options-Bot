@@ -3624,5 +3624,19 @@
     "contracts": 47,
     "needsRobinhoodPricing": false,
     "reason": "eod"
+  },
+  {
+    "id": "CCL_2026-12-18_entry_2026-12-18T16:45:54.110281+00:00",
+    "tradeId": "CCL_2026-12-18",
+    "action": "entry",
+    "createdAt": "2026-12-18T16:45:54.110286+00:00",
+    "symbol": "CCL",
+    "direction": "long",
+    "optionSymbol": "CCL261218C00031500",
+    "contracts": 333,
+    "optionEntryPriceAtScreen": 0.15,
+    "needsRobinhoodPricing": false,
+    "stockEntryPrice": 31.33,
+    "allocDollar": 5001.63
   }
 ]
