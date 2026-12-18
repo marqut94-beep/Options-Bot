@@ -24,7 +24,11 @@
       "optionEntryPrice": 0.12,
       "optionEntryTime": "2026-12-18T17:57:51.192656+00:00",
       "optionContracts": 467,
-      "optionPricedVia": "trade"
+      "optionPricedVia": "trade",
+      "lastPrice": 31.4587,
+      "lastPriceAt": "2026-12-18T17:58:00Z",
+      "unrealizedDollar": 10.72,
+      "unrealizedPct": 0.1908
     },
     "LEN_2026-12-17": {
       "symbol": "LEN",
@@ -2576,8 +2580,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-18T17:57:47.691886+00:00",
-    "lastCheckEt": "2026-12-18T12:57:47.691280-05:00",
+    "lastCheckAt": "2026-12-18T17:59:24.525215+00:00",
+    "lastCheckEt": "2026-12-18T12:59:24.524515-05:00",
     "status": "ok"
   }
 }
