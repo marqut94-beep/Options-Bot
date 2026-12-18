@@ -1486,5 +1486,16 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 31.3988,
     "allocDollar": 5607.83
+  },
+  {
+    "id": "CCL_2026-12-18_exit_close_all_2026-12-18T21:39:05.459329+00:00",
+    "tradeId": "CCL_2026-12-18",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-18T21:39:05.459331+00:00",
+    "symbol": "CCL",
+    "optionSymbol": "CCL261218C00031500",
+    "contracts": 467,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
