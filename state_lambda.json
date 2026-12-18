@@ -1,5 +1,29 @@
 {
   "trades": {
+    "CCL_2026-12-18": {
+      "symbol": "CCL",
+      "date": "2026-12-18",
+      "direction": "long",
+      "entryTime": "2026-12-18T16:44:00Z",
+      "entryPrice": 31.33,
+      "shares": 160,
+      "convictionScore": 0.0002,
+      "allocDollar": 5001.63,
+      "stopPrice": 30.390099999999997,
+      "targetPrice": 32.5832,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0026,
+      "pctChangeAtScreen": 4.0864,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": "CCL261218C00031500",
+      "optionStrike": "31.5",
+      "optionExpiration": "2026-12-18",
+      "optionEntryPrice": 0.15,
+      "optionEntryTime": "2026-12-18T16:45:54.110249+00:00",
+      "optionContracts": 333,
+      "optionPricedVia": "trade"
+    },
     "KMX_2026-12-17": {
       "symbol": "KMX",
       "date": "2026-12-17",
@@ -5114,8 +5138,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-18T16:44:50.313812+00:00",
-    "lastCheckEt": "2026-12-18T11:44:50.311955-05:00",
+    "lastCheckAt": "2026-12-18T16:45:50.392364+00:00",
+    "lastCheckEt": "2026-12-18T11:45:50.390497-05:00",
     "status": "ok"
   }
 }
