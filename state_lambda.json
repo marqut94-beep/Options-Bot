@@ -11,7 +11,7 @@
       "allocDollar": 5001.63,
       "stopPrice": 30.390099999999997,
       "targetPrice": 32.5832,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0026,
       "pctChangeAtScreen": 4.0864,
@@ -26,7 +26,15 @@
       "lastPrice": 31.35,
       "lastPriceAt": "2026-12-18T20:53:00Z",
       "unrealizedDollar": 3.2,
-      "unrealizedPct": 0.0638
+      "unrealizedPct": 0.0638,
+      "optionExitPrice": 0.01,
+      "optionExitTime": "2026-12-18T20:55:50.781193+00:00",
+      "optionReturnPct": -93.3333,
+      "exitTime": "2026-12-18T20:55:50.781224+00:00",
+      "exitPrice": 31.405,
+      "exitReason": "eod",
+      "returnPct": 0.2394,
+      "dollarPnl": 12.0
     },
     "KMX_2026-12-17": {
       "symbol": "KMX",
@@ -5142,8 +5150,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-18T20:54:50.408483+00:00",
-    "lastCheckEt": "2026-12-18T15:54:50.406572-05:00",
+    "lastCheckAt": "2026-12-18T20:55:50.327921+00:00",
+    "lastCheckEt": "2026-12-18T15:55:50.325960-05:00",
     "status": "ok"
   }
 }
