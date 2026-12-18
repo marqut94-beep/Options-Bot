@@ -1,5 +1,23 @@
 {
   "trades": {
+    "CCL_2026-12-18": {
+      "symbol": "CCL",
+      "date": "2026-12-18",
+      "direction": "long",
+      "entryTime": "2026-12-18T19:02:00Z",
+      "entryPrice": 31.49,
+      "shares": 2,
+      "convictionScore": 0.0,
+      "allocDollar": 50.0,
+      "stopPrice": 30.545299999999997,
+      "targetPrice": 32.7496,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0,
+      "pctChangeAtScreen": 4.6179,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "LYB_2026-12-16": {
       "symbol": "LYB",
       "date": "2026-12-16",
@@ -2005,8 +2023,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-18T19:02:12.776559+00:00",
-    "lastCheckEt": "2026-12-18T14:02:12.775758-05:00",
+    "lastCheckAt": "2026-12-18T19:03:12.933142+00:00",
+    "lastCheckEt": "2026-12-18T14:03:12.932321-05:00",
     "status": "ok"
   }
 }
