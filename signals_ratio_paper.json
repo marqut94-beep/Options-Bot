@@ -1211,5 +1211,15 @@
     "createdAt": "2026-12-16T20:55:50.371550+00:00",
     "symbol": "ALKS",
     "reason": "eod"
+  },
+  {
+    "id": "CCL_2026-12-18_entry_2026-12-18T19:03:52.894670+00:00",
+    "tradeId": "CCL_2026-12-18",
+    "action": "entry",
+    "createdAt": "2026-12-18T19:03:52.894682+00:00",
+    "symbol": "CCL",
+    "direction": "long",
+    "stockEntryPrice": 31.49,
+    "allocDollar": 50.0
   }
 ]
