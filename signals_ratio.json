@@ -1373,5 +1373,13 @@
     "direction": "long",
     "stockEntryPrice": 31.49,
     "allocDollar": 50.0
+  },
+  {
+    "id": "CCL_2026-12-18_exit_close_all_2026-12-18T20:55:13.056872+00:00",
+    "tradeId": "CCL_2026-12-18",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-18T20:55:13.056876+00:00",
+    "symbol": "CCL",
+    "reason": "eod"
   }
 ]
