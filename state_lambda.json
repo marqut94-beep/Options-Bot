@@ -23,10 +23,10 @@
       "optionEntryTime": "2026-12-18T16:45:54.110249+00:00",
       "optionContracts": 333,
       "optionPricedVia": "trade",
-      "lastPrice": 31.31,
-      "lastPriceAt": "2026-12-18T17:25:00Z",
-      "unrealizedDollar": -3.2,
-      "unrealizedPct": -0.0638
+      "lastPrice": 31.415,
+      "lastPriceAt": "2026-12-18T17:26:00Z",
+      "unrealizedDollar": 13.6,
+      "unrealizedPct": 0.2713
     },
     "KMX_2026-12-17": {
       "symbol": "KMX",
@@ -5142,8 +5142,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-18T17:26:50.227486+00:00",
-    "lastCheckEt": "2026-12-18T12:26:50.225591-05:00",
+    "lastCheckAt": "2026-12-18T17:27:50.405568+00:00",
+    "lastCheckEt": "2026-12-18T12:27:50.363595-05:00",
     "status": "ok"
   }
 }
