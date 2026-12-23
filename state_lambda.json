@@ -12,7 +12,7 @@
       "stopPrice": 16.926499999999997,
       "targetPrice": 18.148,
       "status": "open",
-      "partialTaken": false,
+      "partialTaken": true,
       "relVol": 4.6977,
       "pctChangeAtScreen": 3.3156,
       "dataSource": "alpaca-sip",
@@ -26,7 +26,16 @@
       "lastPrice": 18.115,
       "lastPriceAt": "2026-12-23T20:28:00Z",
       "unrealizedDollar": 254.69,
-      "unrealizedPct": 3.8109
+      "unrealizedPct": 3.8109,
+      "partialExitPrice": 18.148,
+      "partialExitTime": "2026-12-23T20:29:00Z",
+      "partialDollarPnl": 26.52,
+      "sharesPartial": 38,
+      "sharesRemainder": 345,
+      "remainderFloor": 17.799,
+      "remainderTarget": 19.544,
+      "optionContractsPartial": null,
+      "optionContractsRemainder": null
     },
     "CCL_2026-12-18": {
       "symbol": "CCL",
@@ -5178,8 +5187,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-23T20:29:50.419735+00:00",
-    "lastCheckEt": "2026-12-23T15:29:50.417805-05:00",
+    "lastCheckAt": "2026-12-23T20:31:50.856588+00:00",
+    "lastCheckEt": "2026-12-23T15:31:50.822461-05:00",
     "status": "ok"
   }
 }
