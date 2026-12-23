@@ -22,7 +22,11 @@
       "optionEntryPrice": null,
       "optionEntryTime": "2026-12-23T18:37:56.192833+00:00",
       "optionContracts": null,
-      "optionPricedVia": null
+      "optionPricedVia": null,
+      "lastPrice": 17.495,
+      "lastPriceAt": "2026-12-23T18:37:00Z",
+      "unrealizedDollar": 17.24,
+      "unrealizedPct": 0.2579
     },
     "CCL_2026-12-18": {
       "symbol": "CCL",
@@ -5174,8 +5178,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-23T18:37:52.934422+00:00",
-    "lastCheckEt": "2026-12-23T13:37:52.932588-05:00",
+    "lastCheckAt": "2026-12-23T18:38:50.434410+00:00",
+    "lastCheckEt": "2026-12-23T13:38:50.432548-05:00",
     "status": "ok"
   }
 }
