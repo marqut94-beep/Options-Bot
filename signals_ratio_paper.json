@@ -1230,5 +1230,13 @@
     "symbol": "HUBG",
     "partialExitPct": 0.1,
     "reason": "target"
+  },
+  {
+    "id": "HUBG_2026-12-23_exit_close_all_2026-12-23T20:55:50.070268+00:00",
+    "tradeId": "HUBG_2026-12-23",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-23T20:55:50.070273+00:00",
+    "symbol": "HUBG",
+    "reason": "eod"
   }
 ]
