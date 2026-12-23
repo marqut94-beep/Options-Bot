@@ -16,7 +16,11 @@
       "relVol": 3.4105,
       "pctChangeAtScreen": 3.3156,
       "dataSource": "alpaca-sip",
-      "sizingMethod": "ratio-relvol"
+      "sizingMethod": "ratio-relvol",
+      "lastPrice": 17.495,
+      "lastPriceAt": "2026-12-23T18:37:00Z",
+      "unrealizedDollar": 0.18,
+      "unrealizedPct": 0.2579
     },
     "CCL_2026-12-18": {
       "symbol": "CCL",
@@ -2046,8 +2050,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-23T18:37:49.894952+00:00",
-    "lastCheckEt": "2026-12-23T13:37:49.894107-05:00",
+    "lastCheckAt": "2026-12-23T18:38:49.934002+00:00",
+    "lastCheckEt": "2026-12-23T13:38:49.929032-05:00",
     "status": "ok"
   }
 }
