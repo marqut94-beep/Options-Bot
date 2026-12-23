@@ -3675,5 +3675,16 @@
     "needsRobinhoodPricing": false,
     "partialExitPct": 0.1,
     "reason": "target"
+  },
+  {
+    "id": "HUBG_2026-12-23_exit_close_all_2026-12-23T20:55:44.481037+00:00",
+    "tradeId": "HUBG_2026-12-23",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-23T20:55:44.481041+00:00",
+    "symbol": "HUBG",
+    "optionSymbol": null,
+    "contracts": null,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
