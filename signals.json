@@ -1511,5 +1511,16 @@
     "needsRobinhoodPricing": false,
     "stockEntryPrice": 17.705,
     "allocDollar": 7168.4
+  },
+  {
+    "id": "HUBG_2026-12-23_exit_close_all_2026-12-23T23:48:02.997507+00:00",
+    "tradeId": "HUBG_2026-12-23",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-23T23:48:02.997509+00:00",
+    "symbol": "HUBG",
+    "optionSymbol": null,
+    "contracts": null,
+    "needsRobinhoodPricing": false,
+    "reason": "eod"
   }
 ]
