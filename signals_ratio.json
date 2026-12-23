@@ -1381,5 +1381,15 @@
     "createdAt": "2026-12-18T20:55:13.056876+00:00",
     "symbol": "CCL",
     "reason": "eod"
+  },
+  {
+    "id": "HUBG_2026-12-23_entry_2026-12-23T18:37:15.928771+00:00",
+    "tradeId": "HUBG_2026-12-23",
+    "action": "entry",
+    "createdAt": "2026-12-23T18:37:15.928782+00:00",
+    "symbol": "HUBG",
+    "direction": "long",
+    "stockEntryPrice": 17.45,
+    "allocDollar": 67.63
   }
 ]
