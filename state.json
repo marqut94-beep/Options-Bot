@@ -1,5 +1,31 @@
 {
   "trades": {
+    "HUBG_2026-12-23": {
+      "symbol": "HUBG",
+      "date": "2026-12-23",
+      "direction": "long",
+      "entryTime": "2026-12-23T19:25:00Z",
+      "entryPrice": 17.705,
+      "shares": 405,
+      "signalTime": "2026-12-23T14:35:00Z",
+      "signalAgeMinutes": 291.4,
+      "convictionScore": 0.2891,
+      "allocDollar": 7168.4,
+      "stopPrice": 17.173849999999998,
+      "targetPrice": 18.4132,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 5.4694,
+      "pctChangeAtScreen": 4.8253,
+      "dataSource": "alpaca-sip",
+      "optionSymbol": null,
+      "optionStrike": null,
+      "optionExpiration": null,
+      "optionEntryPrice": null,
+      "optionEntryTime": "2026-12-23T19:26:22.657847+00:00",
+      "optionContracts": null,
+      "optionPricedVia": null
+    },
     "CCL_2026-12-18": {
       "symbol": "CCL",
       "date": "2026-12-18",
@@ -2590,8 +2616,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-22T23:58:33.807480+00:00",
-    "lastCheckEt": "2026-12-22T18:58:33.806856-05:00",
+    "lastCheckAt": "2026-12-23T19:26:21.965855+00:00",
+    "lastCheckEt": "2026-12-23T14:26:21.965406-05:00",
     "status": "ok"
   }
 }
