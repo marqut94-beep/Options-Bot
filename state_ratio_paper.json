@@ -11,7 +11,7 @@
       "allocDollar": 67.63,
       "stopPrice": 16.926499999999997,
       "targetPrice": 18.148,
-      "status": "open",
+      "status": "closed",
       "partialTaken": true,
       "relVol": 3.4105,
       "pctChangeAtScreen": 3.3156,
@@ -27,7 +27,12 @@
       "sharesPartial": 1,
       "sharesRemainder": 3,
       "remainderFloor": 17.799,
-      "remainderTarget": 19.195
+      "remainderTarget": 19.195,
+      "exitTime": "2026-12-23T20:55:50.070236+00:00",
+      "exitPrice": 18.16,
+      "exitReason": "eod",
+      "returnPct": 4.0544,
+      "dollarPnl": 2.83
     },
     "CCL_2026-12-18": {
       "symbol": "CCL",
@@ -2057,8 +2062,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-23T20:54:49.826765+00:00",
-    "lastCheckEt": "2026-12-23T15:54:49.825934-05:00",
+    "lastCheckAt": "2026-12-23T20:55:49.838446+00:00",
+    "lastCheckEt": "2026-12-23T15:55:49.837544-05:00",
     "status": "ok"
   }
 }
