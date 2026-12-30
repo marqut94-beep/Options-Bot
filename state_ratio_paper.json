@@ -17,10 +17,10 @@
       "pctChangeAtScreen": 4.0616,
       "dataSource": "alpaca-sip",
       "sizingMethod": "ratio-relvol",
-      "lastPrice": 39.4559,
-      "lastPriceAt": "2026-12-30T20:50:00Z",
-      "unrealizedDollar": 0.26,
-      "unrealizedPct": 0.6528
+      "lastPrice": 39.5,
+      "lastPriceAt": "2026-12-30T20:51:00Z",
+      "unrealizedDollar": 0.3,
+      "unrealizedPct": 0.7653
     },
     "HUBG_2026-12-23": {
       "symbol": "HUBG",
@@ -2084,8 +2084,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-30T20:51:49.932059+00:00",
-    "lastCheckEt": "2026-12-30T15:51:49.931254-05:00",
+    "lastCheckAt": "2026-12-30T20:52:49.876660+00:00",
+    "lastCheckEt": "2026-12-30T15:52:49.875849-05:00",
     "status": "ok"
   }
 }
