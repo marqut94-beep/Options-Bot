@@ -1418,5 +1418,13 @@
     "direction": "long",
     "stockEntryPrice": 39.22,
     "allocDollar": 50.02
+  },
+  {
+    "id": "S_2026-12-30_exit_close_all_2026-12-30T20:55:13.007875+00:00",
+    "tradeId": "S_2026-12-30",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-30T20:55:13.007878+00:00",
+    "symbol": "S",
+    "reason": "eod"
   }
 ]
