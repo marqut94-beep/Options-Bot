@@ -1238,5 +1238,13 @@
     "createdAt": "2026-12-23T20:55:50.070273+00:00",
     "symbol": "HUBG",
     "reason": "eod"
+  },
+  {
+    "id": "S_2026-12-30_exit_close_all_2026-12-30T20:55:50.088851+00:00",
+    "tradeId": "S_2026-12-30",
+    "action": "exit_close_all",
+    "createdAt": "2026-12-30T20:55:50.088855+00:00",
+    "symbol": "S",
+    "reason": "eod"
   }
 ]
