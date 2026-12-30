@@ -1,5 +1,23 @@
 {
   "trades": {
+    "S_2026-12-30": {
+      "symbol": "S",
+      "date": "2026-12-30",
+      "direction": "long",
+      "entryTime": "2026-12-30T20:09:00Z",
+      "entryPrice": 39.2,
+      "shares": 1,
+      "convictionScore": 0.001,
+      "allocDollar": 50.07,
+      "stopPrice": 38.024,
+      "targetPrice": 40.76800000000001,
+      "status": "open",
+      "partialTaken": false,
+      "relVol": 2.0058,
+      "pctChangeAtScreen": 4.0616,
+      "dataSource": "alpaca-sip",
+      "sizingMethod": "ratio-relvol"
+    },
     "HUBG_2026-12-23": {
       "symbol": "HUBG",
       "date": "2026-12-23",
@@ -2062,8 +2080,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-30T20:08:49.942049+00:00",
-    "lastCheckEt": "2026-12-30T15:08:49.933356-05:00",
+    "lastCheckAt": "2026-12-30T20:10:49.843490+00:00",
+    "lastCheckEt": "2026-12-30T15:10:49.842913-05:00",
     "status": "ok"
   }
 }
