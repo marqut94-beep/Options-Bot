@@ -11,7 +11,7 @@
       "allocDollar": 50.02,
       "stopPrice": 38.0434,
       "targetPrice": 40.7888,
-      "status": "open",
+      "status": "closed",
       "partialTaken": false,
       "relVol": 2.0015,
       "pctChangeAtScreen": 4.1147,
@@ -20,7 +20,12 @@
       "lastPrice": 39.525,
       "lastPriceAt": "2026-12-30T20:53:00Z",
       "unrealizedDollar": 0.3,
-      "unrealizedPct": 0.7777
+      "unrealizedPct": 0.7777,
+      "exitTime": "2026-12-30T20:55:13.007840+00:00",
+      "exitPrice": 39.525,
+      "exitReason": "eod",
+      "returnPct": 0.7777,
+      "dollarPnl": 0.3
     },
     "HUBG_2026-12-23": {
       "symbol": "HUBG",
@@ -2088,8 +2093,8 @@
     }
   },
   "heartbeat": {
-    "lastCheckAt": "2026-12-30T20:54:12.786844+00:00",
-    "lastCheckEt": "2026-12-30T15:54:12.786265-05:00",
+    "lastCheckAt": "2026-12-30T20:55:12.825561+00:00",
+    "lastCheckEt": "2026-12-30T15:55:12.808809-05:00",
     "status": "ok"
   }
 }
