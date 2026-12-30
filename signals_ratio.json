@@ -1408,5 +1408,15 @@
     "createdAt": "2026-12-23T20:55:13.014846+00:00",
     "symbol": "HUBG",
     "reason": "eod"
+  },
+  {
+    "id": "S_2026-12-30_entry_2026-12-30T20:09:15.671844+00:00",
+    "tradeId": "S_2026-12-30",
+    "action": "entry",
+    "createdAt": "2026-12-30T20:09:15.671856+00:00",
+    "symbol": "S",
+    "direction": "long",
+    "stockEntryPrice": 39.22,
+    "allocDollar": 50.02
   }
 ]
